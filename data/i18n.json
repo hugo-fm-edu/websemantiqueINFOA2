@@ -1,0 +1,180 @@
+{
+  "_meta": {
+    "comment": "Source de contenu multilingue centralisee. Structure: { id_bloc: { lang: contenu } }. Remplace la base SQL / le fichier XML demande par le sujet, dans une version compatible hebergement statique (lu via fetch() par assets/js/i18n.js).",
+    "langs": ["fr", "en", "zh"]
+  },
+
+  "site.title": {
+    "fr": "Hugo FERREIRA MIGUEL - Portfolio Web Sémantique",
+    "en": "Hugo FERREIRA MIGUEL - Semantic Web Portfolio",
+    "zh": "Hugo FERREIRA MIGUEL - 语义网作品集"
+  },
+  "site.author": {
+    "fr": "Hugo FERREIRA MIGUEL",
+    "en": "Hugo FERREIRA MIGUEL",
+    "zh": "Hugo FERREIRA MIGUEL"
+  },
+
+  "nav.home": { "fr": "Accueil", "en": "Home", "zh": "首页" },
+  "nav.about": { "fr": "À propos", "en": "About", "zh": "关于我" },
+  "nav.projects": { "fr": "Réalisations", "en": "Projects", "zh": "项目" },
+  "nav.lang_switch_label": { "fr": "Changer de langue", "en": "Switch language", "zh": "切换语言" },
+
+  "home.hero_title": {
+    "fr": "Hugo FERREIRA MIGUEL",
+    "en": "Hugo FERREIRA MIGUEL",
+    "zh": "Hugo FERREIRA MIGUEL"
+  },
+  "home.hero_subtitle": {
+    "fr": "Futur ingénieur en Informatique",
+    "en": "Future computer engineer",
+    "zh": "未来的计算机工程师"
+  },
+  "home.intro_paragraph": {
+    "fr": "",
+    "en": "",
+    "zh": ""
+  },
+  "home.cta_projects": { "fr": "Voir mes réalisations →", "en": "See my projects →", "zh": "查看我的项目 →" },
+  "home.cta_about": { "fr": "Mon profil →", "en": "My profile →", "zh": "查看简介 →" },
+
+  "home.video_heading": {
+    "fr": "Présentation vidéo du projet",
+    "en": "Video presentation of the project",
+    "zh": "项目视频介绍"
+  },
+  "home.video_caption": {
+    "fr": "Vidéo de présentation, sous-titrée en français / anglais / chinois.",
+    "en": "Presentation video, subtitled in French / English / Chinese.",
+    "zh": "项目介绍视频，提供法语/英语/中文字幕。"
+  },
+
+  "about.heading": { "fr": "À propos de moi", "en": "About me", "zh": "关于我" },
+  "about.job_title": {
+    "fr": "Apprenti ingénieur en Informatique à Sup Galilée",
+    "en": "Apprentice Computer Engineering Student at Sup Galilée",
+    "zh": "Sup Galilée 计算机工程实习工程师"
+  },
+  "about.bio": {
+    "fr": "PLACEHOLDER - Biographie courte (parcours, école, entreprise, intérêts techniques).",
+    "en": "PLACEHOLDER - Short biography (background, school, company, technical interests).",
+    "zh": "占位符 - 简短简介（学习背景、学校、公司、技术兴趣）。"
+  },
+  "about.education_heading": { "fr": "Formation", "en": "Education", "zh": "教育经历" },
+  "about.education_item1": {
+    "fr": "Diplôme d'ingénieur informatique (en cours) - Institut Galilée, Sorbonne Paris Nord, 2024–2027",
+    "en": "Computer Engineering Degree (in progress) - Institut Galilée, Sorbonne Paris Nord, 2024–2027",
+    "zh": "计算机工程学位（在读） - Galilée 学院，索邦巴黎北大学，2024–2027"
+  },
+  "about.education_item2": {
+    "fr": "BUT Métiers du Multimédia et de l'Internet - IUT de Bobigny, Sorbonne Paris Nord, 2021-2024",
+    "en": "BUT Multimedia and Internet Professions - IUT de Bobigny, Sorbonne Paris Nord, 2021-2024",
+    "zh": "多媒体与互联网职业技术学士 - IUT de Bobigny，索邦巴黎北大学，2021-2024"
+  },
+  "about.experience_heading": { "fr": "Expérience", "en": "Experience", "zh": "工作经历" },
+  "about.experience_item1": {
+    "fr": "Apprenti développeur & chef de projet chez Pétrarque (depuis 2023).",
+    "en": "Apprentice developer & project manager at Pétrarque (since 2023).",
+    "zh": "Pétrarque 公司实习开发工程师兼项目负责人（2023 年至今）。"
+  },
+  "about.skills_heading": { "fr": "Compétences", "en": "Skills", "zh": "技能" },
+  "about.contact_heading": { "fr": "Contact", "en": "Contact", "zh": "联系方式" },
+  "about.email_label": { "fr": "Courriel", "en": "Email", "zh": "电子邮箱" },
+  "about.cv_download": { "fr": "Télécharger mon CV (PDF)", "en": "Download my CV (PDF)", "zh": "下载简历（PDF）" },
+  "about.rdfa_note": {
+    "fr": "Cette page est balisée en RDFa (vocabulaire schema.org) : les informations ci-dessus sont lisibles par les machines.",
+    "en": "This page is marked up with RDFa (schema.org vocabulary): the information above is machine-readable.",
+    "zh": "本页面使用 RDFa（schema.org 词汇表）标记：以上信息可供机器读取。"
+  },
+
+  "projects.heading": { "fr": "Mes réalisations en Web Sémantique", "en": "My Semantic Web projects", "zh": "我的语义网项目" },
+  "projects.video_intro": {
+    "fr": "Cette vidéo de présentation illustre également mes compétences en gestion du multilinguisme : elle est disponible avec des sous-titres en français, anglais et chinois, activés automatiquement selon la langue du site.",
+    "en": "This presentation video also demonstrates my multilingual skills: subtitles are available in French, English and Chinese, automatically activated according to the site language.",
+    "zh": "这段介绍视频同时展示了我的多语言处理能力：提供法语、英语和中文字幕，并根据网站语言自动激活。"
+  },
+  "projects.intro": {
+    "fr": "Travaux pratiques réalisés au cours du semestre à Sup Galilée : de la syntaxe XML aux ontologies RDFS, en passant par les transformations XSLT et les annotations sémantiques RDFa.",
+    "en": "Practical work completed during the semester at Sup Galilée: from XML syntax to RDFS ontologies, through XSLT transformations and RDFa semantic annotations.",
+    "zh": "本学期在 Sup Galilée 完成的实践项目：从 XML 语法到 RDFS 本体，涵盖 XSLT 转换与 RDFa 语义标注。"
+  },
+
+  "projects.tp1.title": {
+    "fr": "TP1 - XML : structure et bien-formage",
+    "en": "Lab 1 - XML: structure and well-formedness",
+    "zh": "实验一 - XML：结构与格式规范"
+  },
+  "projects.tp1.desc": {
+    "fr": "Correction de fichiers XML mal formés et rédaction d'une DTD commune. Modélisation de la saga La Compagnie des glaces (63 tomes, 16 intégrales) en XHTML+CSS avec requêtes XPath, validé W3C. Création d'un faire-part de mariage SVG animé et d'un trucage d'image humoristique (FORET MAG), validés W3C.",
+    "en": "Correcting malformed XML files and writing a shared DTD. Modelling the La Compagnie des glaces saga (63 volumes, 16 omnibus editions) in XHTML+CSS with XPath queries, W3C-validated. Creating an animated SVG wedding invitation and a humorous image composite (FORET MAG), both W3C-validated.",
+    "zh": "修正格式错误的 XML 文件并编写公共 DTD。将《冰雪公司》系列（63 卷，16 部合集）建模为 XHTML+CSS 并使用 XPath 查询，通过 W3C 验证。创建 SVG 动画请柬与幽默图像合成作品（FORET MAG），均通过 W3C 验证。"
+  },
+
+  "projects.tp2.title": {
+    "fr": "TP2 - DTD, XML Schema et XSLT",
+    "en": "Lab 2 - DTD, XML Schema and XSLT",
+    "zh": "实验二 - DTD、XML Schema 与 XSLT"
+  },
+  "projects.tp2.desc": {
+    "fr": "DTD et XSD pour un fichier de données enseignants : éléments obligatoires/optionnels, attribut énuméré, contenu mixte. XSD avec contraintes de clé garantissant l'intégrité référentielle entre modules et enseignants. Trois feuilles XSLT : tableau coloré, flux RSS Le Monde en grille 2 colonnes, texte multilingue TMX (encodé UTF-16).",
+    "en": "DTD and XSD for a teacher data file: required/optional elements, enumerated attribute, mixed content. XSD with key constraints ensuring referential integrity between modules and teachers. Three XSLT stylesheets: coloured table, Le Monde RSS feed as a two-column grid, multilingual TMX text (UTF-16 encoding).",
+    "zh": "为教师数据文件编写 DTD 和 XSD：必填/可选元素、枚举属性、混合内容。带键约束的 XSD 保证模块与教师之间的参照完整性。三张 XSLT 样式表：彩色表格、《世界报》RSS 双列网格、TMX 多语言文本（UTF-16 编码）。"
+  },
+
+  "projects.tp3.title": {
+    "fr": "TP3 - RDF, RDFS et SPARQL avec Corese",
+    "en": "Lab 3 - RDF, RDFS and SPARQL with Corese",
+    "zh": "实验三 - RDF、RDFS 与 Corese SPARQL"
+  },
+  "projects.tp3.desc": {
+    "fr": "Modélisation d'un domaine cinéma en RDF/XML et RDFS (classes Film, Réalisateur), validé W3C, graphe SVG généré par Corese. Puis ontologie complète de La Compagnie des glaces : hiérarchie RDFS Oeuvre → Saga/Intégrale/Tome, requêtes SPARQL. La requête d'inférence renvoie 80 œuvres grâce à rdfs:subClassOf, sans déclaration explicite dans les données.",
+    "en": "Modelling a cinema domain in RDF/XML and RDFS (Film and Director classes), W3C-validated, SVG graph generated by Corese. Then a full ontology for La Compagnie des glaces: RDFS hierarchy Oeuvre → Saga/Intégrale/Tome, SPARQL queries. An inference query returns 80 works via rdfs:subClassOf, without explicit type declarations in the data.",
+    "zh": "使用 RDF/XML 和 RDFS 对电影领域建模（Film、Réalisateur 类），通过 W3C 验证，由 Corese 生成 SVG 图形。随后为《冰雪公司》建立完整本体：RDFS 层次结构 Oeuvre → Saga/Intégrale/Tome，在 Corese 中执行 SPARQL 查询。推理查询通过 rdfs:subClassOf 返回 80 部作品，无需在数据中显式声明类型。"
+  },
+
+  "projects.tp4.title": {
+    "fr": "TP4 - XSD Parlement Européen & Unicode PHP",
+    "en": "Lab 4 - XSD European Parliament & Unicode PHP",
+    "zh": "实验四 - XSD 欧洲议会 & PHP Unicode"
+  },
+  "projects.tp4.desc": {
+    "fr": "Schéma XSD complet pour les débats du Parlement Européen : types simples (codes ISO 3166/639), types complexes (député, intervention), contraintes de clé. Document XML d'une séance réelle validé avec xmllint. Feuille XSLT reproduisant le rendu europarl.europa.eu. Programme PHP codant manuellement UCS-4, UTF-8 et UTF-16 BE par opérateurs bit à bit.",
+    "en": "Full XSD schema for European Parliament debates: simple types (ISO 3166/639 codes), complex types (MEP, intervention), key constraints. XML document of a real session validated with xmllint. XSLT stylesheet reproducing the europarl.europa.eu layout. PHP programme manually encoding UCS-4, UTF-8 and UTF-16 BE using bitwise operators.",
+    "zh": "为欧洲议会辩论设计完整 XSD 模式：简单类型（ISO 3166/639 代码）、复杂类型（议员、发言）、键约束。真实会议的 XML 文档通过 xmllint 验证。XSLT 样式表还原 europarl.europa.eu 页面布局。PHP 程序使用位运算符手动实现 UCS-4、UTF-8 和 UTF-16 BE 编码。"
+  },
+
+  "projects.tp5.title": {
+    "fr": "TP5 - RDFa et annotations sémantiques",
+    "en": "Lab 5 - RDFa and semantic annotations",
+    "zh": "实验五 - RDFa 与语义标注"
+  },
+  "projects.tp5.desc": {
+    "fr": "Annotation de la page La Compagnie des glaces avec RDFa : vocabulaires FOAF (foaf:name, foaf:depiction), DBpedia Ontology (dbo:FictionalCharacter, dbo:author) et préfixe cdg: propre à la saga pour les relations entre personnages (allié, ennemi, père, fils). Chaque ressource devient un nœud du graphe RDF, vérifié avec OpenLink Structured Data Sniffer. Application au portfolio individuel avec schema.org.",
+    "en": "Annotation of the La Compagnie des glaces page with RDFa: FOAF vocabulary (foaf:name, foaf:depiction), DBpedia Ontology (dbo:FictionalCharacter, dbo:author) and a custom cdg: prefix for character relations (ally, enemy, father, son). Each resource becomes an RDF graph node, verified with OpenLink Structured Data Sniffer. Applied to the individual portfolio using schema.org.",
+    "zh": "使用 RDFa 标注《冰雪公司》页面：FOAF 词汇（foaf:name、foaf:depiction）、DBpedia 本体（dbo:FictionalCharacter、dbo:author）及自定义 cdg: 前缀（人物关系：盟友、敌人、父子）。每个资源成为 RDF 图中的节点，通过 OpenLink Structured Data Sniffer 验证。并将 RDFa 应用于个人作品集（schema.org 词汇）。"
+  },
+
+  "projects.view_source": { "fr": "Voir le code source", "en": "View source code", "zh": "查看源代码" },
+  "projects.download_file": { "fr": "Télécharger le fichier", "en": "Download file", "zh": "下载文件" },
+  "projects.view_demo": { "fr": "Voir la démo", "en": "View demo", "zh": "查看演示" },
+
+  "projects.tp1.btn1": { "fr": "Catalogue des intégrales (XHTML)", "en": "Complete series catalogue (XHTML)", "zh": "查看合集目录（XHTML）" },
+  "projects.tp1.btn2": { "fr": "Faire-part SVG animé", "en": "Animated SVG invitation", "zh": "SVG 动画请柬" },
+
+  "projects.tp2.btn1": { "fr": "Visualisation après XSLT", "en": "XSLT-rendered view", "zh": "XSLT 转换结果" },
+  "projects.tp2.btn2": { "fr": "Feuille de style XSL", "en": "XSL stylesheet", "zh": "XSL 样式表" },
+
+  "projects.tp3.btn1": { "fr": "Graphe RDF (SVG)", "en": "RDF graph (SVG)", "zh": "RDF 图（SVG）" },
+  "projects.tp3.btn2": { "fr": "Fichier RDF/XML", "en": "RDF/XML file", "zh": "RDF/XML 文件" },
+
+  "projects.tp4.btn1": { "fr": "Rendu HTML du Parlement", "en": "Parliament HTML output", "zh": "议会辩论 HTML 页面" },
+  "projects.tp4.btn2": { "fr": "Schéma XSD", "en": "XSD schema", "zh": "XSD 模式文件" },
+
+  "projects.tp5.btn1": { "fr": "Page annotée RDFa", "en": "RDFa-annotated page", "zh": "RDFa 语义标注页面" },
+
+  "footer.rights": {
+    "fr": "Portfolio réalisé dans le cadre du cours de Web Sémantique - Sup Galilée, Université Sorbonne Paris Nord.",
+    "en": "Portfolio produced for the Semantic Web course - Sup Galilée, Sorbonne Paris Nord University.",
+    "zh": "本作品集为索邦巴黎北大学 Sup Galilée 语义网课程作业。"
+  }
+}

@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<compteRendu
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="europarl.xsd"
+    legislature="9"
+    mandature="2019-2024">
+
+  <!--  REFERENTIEL-->
+  <referentiel>
+
+    <!--  Pays  -->
+    <pays code="ES" nombreDeputes="59">
+      <nom langue="fr">Espagne</nom>
+      <nom langue="es">España</nom>
+      <nom langue="en">Spain</nom>
+    </pays>
+    <pays code="DE" nombreDeputes="96">
+      <nom langue="fr">Allemagne</nom>
+      <nom langue="de">Deutschland</nom>
+    </pays>
+    <pays code="NL" nombreDeputes="29">
+      <nom langue="fr">Pays-Bas</nom>
+      <nom langue="nl">Nederland</nom>
+    </pays>
+    <pays code="FR" nombreDeputes="79">
+      <nom langue="fr">France</nom>
+    </pays>
+    <pays code="IT" nombreDeputes="76">
+      <nom langue="fr">Italie</nom>
+      <nom langue="it">Italia</nom>
+    </pays>
+    <pays code="BG" nombreDeputes="17">
+      <nom langue="fr">Bulgarie</nom>
+      <nom langue="bg">България</nom>
+    </pays>
+    <pays code="EL" nombreDeputes="21">
+      <nom langue="fr">Grèce</nom>
+      <nom langue="el">Ελλάδα</nom>
+    </pays>
+    <pays code="SI" nombreDeputes="8">
+      <nom langue="fr">Slovénie</nom>
+      <nom langue="sl">Slovenija</nom>
+    </pays>
+    <pays code="CY" nombreDeputes="6">
+      <nom langue="fr">Chypre</nom>
+      <nom langue="el">Κύπρος</nom>
+    </pays>
+    <pays code="HR" nombreDeputes="12">
+      <nom langue="fr">Croatie</nom>
+      <nom langue="hr">Hrvatska</nom>
+    </pays>
+    <pays code="AT" nombreDeputes="19">
+      <nom langue="fr">Autriche</nom>
+      <nom langue="de">Österreich</nom>
+    </pays>
+    <pays code="BE" nombreDeputes="21">
+      <nom langue="fr">Belgique</nom>
+    </pays>
+    <pays code="SE" nombreDeputes="21">
+      <nom langue="fr">Suède</nom>
+      <nom langue="sv">Sverige</nom>
+    </pays>
+    <pays code="PT" nombreDeputes="21">
+      <nom langue="fr">Portugal</nom>
+    </pays>
+    <pays code="MT" nombreDeputes="6">
+      <nom langue="fr">Malte</nom>
+      <nom langue="mt">Malta</nom>
+    </pays>
+    <pays code="HU" nombreDeputes="21">
+      <nom langue="fr">Hongrie</nom>
+      <nom langue="hu">Magyarország</nom>
+    </pays>
+
+    <!-- Mouvements politiques nationaux-->
+    <mouvementPolitiqueNational identifiant="mvt-cdu" pays="DE" groupe="PPE">
+      <nom>Christlich Demokratische Union</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-pvda" pays="NL" groupe="S&amp;D">
+      <nom>Partij van de Arbeid</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-ciudadanos" pays="ES" groupe="Renew">
+      <nom>Ciudadanos</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-eelv" pays="FR" groupe="Verts/ALE">
+      <nom>Europe Écologie Les Verts</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-lega" pays="IT" groupe="ID">
+      <nom>Lega</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-vmro" pays="BG" groupe="ECR">
+      <nom>VMRO – Bulgarski Naroden Sayuz</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-dielinke" pays="DE" groupe="GUE/NGL">
+      <nom>Die Linke</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-kke" pays="EL" groupe="NI">
+      <nom>Parti communiste de Grèce (KKE)</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-forzaitalia" pays="IT" groupe="PPE">
+      <nom>Forza Italia</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-pd" pays="IT" groupe="S&amp;D">
+      <nom>Partito Democratico</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-lms" pays="SI" groupe="Renew">
+      <nom>Lista Marjana Šarca</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-gruene" pays="DE" groupe="Verts/ALE">
+      <nom>Bündnis 90/Die Grünen</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-rn" pays="FR" groupe="ID">
+      <nom>Rassemblement National</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-ellinikilysi" pays="EL" groupe="ECR">
+      <nom>Elliniki Lysi (Solution grecque)</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-m5s" pays="IT" groupe="NI">
+      <nom>Movimento 5 Stelle</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-diko" pays="CY" groupe="S&amp;D">
+      <nom>Dimokratiko Komma (DIKO)</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-nd" pays="EL" groupe="PPE">
+      <nom>Nea Dimokratia</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-sdp" pays="HR" groupe="S&amp;D">
+      <nom>Socijaldemokratska partija Hrvatske</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-afd" pays="DE" groupe="ID">
+      <nom>Alternative für Deutschland</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-fdi" pays="IT" groupe="ECR">
+      <nom>Fratelli d'Italia</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-lagos" pays="EL" groupe="NI">
+      <nom>Indépendant</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-ovp" pays="AT" groupe="PPE">
+      <nom>Österreichische Volkspartei</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-ps-be" pays="BE" groupe="S&amp;D">
+      <nom>Parti Socialiste</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-disy" pays="CY" groupe="PPE">
+      <nom>Dimokratikos Synagermos (DISY)</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-sap" pays="SE" groupe="S&amp;D">
+      <nom>Sveriges socialdemokratiska arbetareparti</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-pcp" pays="PT" groupe="GUE/NGL">
+      <nom>Partido Comunista Português (CDU)</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-pl-mt" pays="MT" groupe="S&amp;D">
+      <nom>Partit Laburista</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-ps-pt" pays="PT" groupe="S&amp;D">
+      <nom>Partido Socialista</nom>
+    </mouvementPolitiqueNational>
+    <mouvementPolitiqueNational identifiant="mvt-dk" pays="HU" groupe="S&amp;D">
+      <nom>Demokratikus Koalíció</nom>
+    </mouvementPolitiqueNational>
+
+    <!-- Deputes europeens-->
+    <!-- La présidence de séance est assurée par une vice-présidente (à vérifier) -->
+    <deputeEuropeen identifiant="depute-presidente" pays="HU" mouvement="mvt-dk">
+      <prenom>Klára</prenom>
+      <nom>Dobrev</nom>
+    </deputeEuropeen>
+
+    <deputeEuropeen identifiant="depute-mcallister" pays="DE" mouvement="mvt-cdu">
+      <prenom>David</prenom>
+      <nom>McAllister</nom>
+      <dateNaissance>1971-01-12</dateNaissance>
+      <lieuNaissance>Berlin</lieuNaissance>
+      <email>david.mcallister@europarl.europa.eu</email>
+      <siteWeb>https://www.davidmcallister.de</siteWeb>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-piri" pays="NL" mouvement="mvt-pvda">
+      <prenom>Kati</prenom>
+      <nom>Piri</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-nart" pays="ES" mouvement="mvt-ciudadanos">
+      <prenom>Javier</prenom>
+      <nom>Nart</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-satouri" pays="FR" mouvement="mvt-eelv">
+      <prenom>Mounir</prenom>
+      <nom>Satouri</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-bonfrisco" pays="IT" mouvement="mvt-lega">
+      <prenom>Anna</prenom>
+      <nom>Bonfrisco</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-dzhambazki" pays="BG" mouvement="mvt-vmro">
+      <prenom>Angel</prenom>
+      <nom>Dzhambazki</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-demirel" pays="DE" mouvement="mvt-dielinke">
+      <prenom>Özlem</prenom>
+      <nom>Demirel</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-nikolaou" pays="EL" mouvement="mvt-kke">
+      <prenom>Lefteris</prenom>
+      <nom>Nikolaou-Alavanos</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-tajani" pays="IT" mouvement="mvt-forzaitalia">
+      <prenom>Antonio</prenom>
+      <nom>Tajani</nom>
+      <dateNaissance>1953-08-04</dateNaissance>
+      <lieuNaissance>Roma</lieuNaissance>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-cozzolino" pays="IT" mouvement="mvt-pd">
+      <prenom>Andrea</prenom>
+      <nom>Cozzolino</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-groselj" pays="SI" mouvement="mvt-lms">
+      <prenom>Klemen</prenom>
+      <nom>Grošelj</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-marquardt" pays="DE" mouvement="mvt-gruene">
+      <prenom>Erik</prenom>
+      <nom>Marquardt</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-mariani" pays="FR" mouvement="mvt-rn">
+      <prenom>Thierry</prenom>
+      <nom>Mariani</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-fragkos" pays="EL" mouvement="mvt-ellinikilysi">
+      <prenom>Emmanouil</prenom>
+      <nom>Fragkos</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-castaldo" pays="IT" mouvement="mvt-m5s">
+      <prenom>Fabio Massimo</prenom>
+      <nom>Castaldo</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-mavrides" pays="CY" mouvement="mvt-diko">
+      <prenom>Kostas</prenom>
+      <nom>Mavrides</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-meimarakis" pays="EL" mouvement="mvt-nd">
+      <prenom>Vangelis</prenom>
+      <nom>Meimarakis</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-picula" pays="HR" mouvement="mvt-sdp">
+      <prenom>Tonino</prenom>
+      <nom>Picula</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-zimniok" pays="DE" mouvement="mvt-afd">
+      <prenom>Bernhard</prenom>
+      <nom>Zimniok</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-fidanza" pays="IT" mouvement="mvt-fdi">
+      <prenom>Carlo</prenom>
+      <nom>Fidanza</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-lagos" pays="EL" mouvement="mvt-lagos">
+      <prenom>Ioannis</prenom>
+      <nom>Lagos</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-karas" pays="AT" mouvement="mvt-ovp">
+      <prenom>Othmar</prenom>
+      <nom>Karas</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-arena" pays="BE" mouvement="mvt-ps-be">
+      <prenom>Maria</prenom>
+      <nom>Arena</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-asimakopoulou" pays="EL" mouvement="mvt-nd">
+      <prenom>Anna-Michelle</prenom>
+      <nom>Asimakopoulou</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-ceccardi" pays="IT" mouvement="mvt-lega">
+      <prenom>Susanna</prenom>
+      <nom>Ceccardi</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-pisapia" pays="IT" mouvement="mvt-pd">
+      <prenom>Giuliano</prenom>
+      <nom>Pisapia</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-lancini" pays="IT" mouvement="mvt-lega">
+      <prenom>Danilo Oscar</prenom>
+      <nom>Lancini</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-fourlas" pays="CY" mouvement="mvt-disy">
+      <prenom>Loucas</prenom>
+      <nom>Fourlas</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-incir" pays="SE" mouvement="mvt-sap">
+      <prenom>Evin</prenom>
+      <nom>Incir</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-bardella" pays="FR" mouvement="mvt-rn">
+      <prenom>Jordan</prenom>
+      <nom>Bardella</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-ferreira" pays="PT" mouvement="mvt-pcp">
+      <prenom>João</prenom>
+      <nom>Ferreira</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-sant" pays="MT" mouvement="mvt-pl-mt">
+      <prenom>Alfred</prenom>
+      <nom>Sant</nom>
+    </deputeEuropeen>
+    <deputeEuropeen identifiant="depute-santos" pays="PT" mouvement="mvt-ps-pt">
+      <prenom>Isabel</prenom>
+      <nom>Santos</nom>
+    </deputeEuropeen>
+
+    <!-- Membres de la Commission / du Conseil -->
+    <membreCommissionConseil identifiant="commissaire-borrell" pays="ES">
+      <prenom>Josep</prenom>
+      <nom>Borrell Fontelles</nom>
+      <fonction>Vice-président de la Commission / Haut représentant de l'Union pour les affaires étrangères et la politique de sécurité</fonction>
+    </membreCommissionConseil>
+
+  </referentiel>
+
+  <!--  SEANCE  -->
+  <seance date="2020-01-14" lieu="Strasbourg">
+
+    <pointOrdreDuJour numero="13" heureDebut="22:00:00">
+      <intitule>Situation en Libye</intitule>
+
+      <!-- Présidente : ouverture du point -->
+      <intervention interlocuteur="depute-presidente" langue="hu" type="presidence">
+        <paragraphe>A következő pont a Bizottság alelnökének és az Unió külügyi és biztonságpolitikai főképviselőjének nyilatkozata a líbiai helyzetről (2019/2984(RSP)).</paragraphe>
+      </intervention>
+
+      <!-- Borrell : déclaration introductive -->
+      <intervention interlocuteur="commissaire-borrell" langue="es" heureDebut="22:00:00">
+        <paragraphe>Señora presidenta, señores diputados, las cosas en Libia están yendo desde lo malo a lo peor. Quizá en los próximos días podamos tener algún rayo de esperanza, pero desde las Navidades los ataques de las fuerzas de Haftar se han intensificado, los bombardeos sobre áreas civiles también. La matanza de treinta militares cadetes en la escuela militar de Trípoli. Condenamos este ataque.</paragraphe>
+        <paragraphe>Pero nos pasamos el día condenando ataques. Y el coste humano de esta guerra por delegación está empezando a ser insoportable para el pueblo libio. Bueno, hace tiempo que es insoportable. Hay trescientas cincuenta mil personas desplazadas en el entorno de Trípoli, miles de combatientes, trescientos civiles muertos, ataques a hospitales, incluyendo personal sanitario y ambulancias, doscientas cincuenta escuelas cerradas.</paragraphe>
+        <paragraphe>The war has been fuelled by several external players sending more weapons and mercenaries every day. It is no longer the war without warriors, as it was called at the beginning – a war without warriors. No – now there are a lot of warriors coming from many different countries, and it has become expanding and escalating, augmenting the risk of terrorism, regional instability, migration in our borders. The United Nations special envoy, Mr Salamé, came on Friday to the Foreign Affairs Council, and he said that no other conflict ever saw a gap between nice words and helpful actions so wide as in Libya.</paragraphe>
+        <paragraphe>Since April, the United Nations Security Council met 15 times to discuss about Libya and failed 15 times to call for a ceasefire. The Security Council: 15 times. But as I said, there is hope that a ceasefire maybe can enter into force. We hoped it was going to enter into force yesterday, but this morning we knew that there was no agreement in Moscow and that General Haftar left Moscow without giving his agreement to this ceasefire.</paragraphe>
+        <paragraphe>We have been repeating many times that the Europeans have to overcome our divisions, our rivalries, and that we have to be more united in order to face the situation.</paragraphe>
+        <paragraphe>Germany is about to announce (I don’t know if it has already formally announced – there were some rumours that it was going to be announced today, but I don’t know exactly) if there is a formal call for the Berlin Conference for next Sunday, after months of preparations, in which we have actively taken part. It should give way to a roadmap for the consolidation of the ceasefire, de-escalation and a return to political negotiations. This could be a good occasion. The Special Envoy was coming here on Friday, Prime Minister Sarraj of the internationally-recognised government was in Brussels. He visited President Sassoli and President Michel; we passed the same message. It was impossible to have a meeting with the other party, with General Haftar. We have been talking with several regional colleagues – Egyptian, Russian and Turkish counterparts. Everybody seems at least a bit concerned that things in Libya are getting out of control. But I cannot assure you that the ceasefire will take place and that the Berlin Conference will take place next Sunday.</paragraphe>
+        <paragraphe>At the last Foreign Affairs Council, I called for talks about Libya and Iran. We strongly supported the Berlin process. We tried to travel to Libya, but it was not possible due to security reasons; I wonder if it was really for security reasons or there was a lack of will to receive us. The fact is that we had to meet here in Brussels, where we had the visit of Sarraj but not the one from Haftar.</paragraphe>
+        <paragraphe>Now we have a mandate from the Foreign Affairs Council to strongly engage with all parties. If there is a ceasefire, and if there is an agreement on the framework of the Berlin process, then we will have to deal with monitoring the ceasefire and effectively controlling the arms embargo. But I wonder who is going to do that seriously.</paragraphe>
+        <paragraphe>We are spending a lot of money in Libya: more than 630 million in cooperation in the last five years. The African Union-United Nations agencies have been able to evacuate more than 5 000 people needing international protection and sent over 50 000 migrants back home voluntarily, with reintegration support. But there are 700 000 sub—Saharan people in Libya. Not all of them want to go to Europe; most of them have a job and a livelihood, and they prefer to stay in Libya as far as the conditions allow them to do so. But if the situation becomes worse and it is impossible for them to stay in Libya, maybe they can try to go to Europe.</paragraphe>
+        <paragraphe>So there is another threat of a push of illegal migration through the central Mediterranean, where the Turks and the Russians are taking the lead. Six months ago in the central Mediterranean these two actors were not present, but today they take the lead, and this is a big change in the geopolitical structure in the Mediterranean basin.</paragraphe>
+        <paragraphe>Six months ago we Europeans were more or less active but we were alone. Now, we are still more or less active – more active today then six months ago – but in fact the Russians and the Turks are having a strong leverage because they have engaged militarily on the ground. Not directly, not through the regular army, but everybody knows that the flow of arms is increasing, and Libya is a kind of cancer which has been metastasizing to Sahel.</paragraphe>
+        <paragraphe>What’s happening in Sahel has a lot to do with the fact that the big amount of arms and the fighters in Libya are contaminating the whole area. Now intelligence reports tell us that a lot of Sudanese, Syrian and people coming from the Middle East are arriving in Libya to fight on one side or the other</paragraphe>
+        <paragraphe>This is the situation. Maybe we will have good news in the next 24 hours, maybe not. Maybe the Germans will call for the conference, maybe not. Maybe we are going to have a ceasefire, maybe not. I really don’t know. I hope that we will have a window of opportunity. Libya is a rich country, one of the richest countries in Africa, despite years of civil strife: rich and with a small population, only 6 million people, who could and should lead a secure and prosperous life.</paragraphe>
+        <paragraphe>Instead, it is entering the ninth year of an immensely destructive and disruptive political crisis. It was never going to be easy for Libya to emerge from 40 years of an annihilating dictatorship and miraculously become a stable democracy. It was going to be difficult, we knew, but no one ever imagined a catastrophe like this – and yet it could become even worse for the Libyans, and for us, if we do not try our very best to halt this conflict and find a political solution. With the support of all Member States and of the Parliament, for sure, I really intend to do just that, hoping that this strong engagement can be part of the solution to keep Libya united and to look for a peaceful solution to this conflict, because we are saying that there is no military solution. But this mantra – there is no military solution – we have been repeating about the Syrian war. ‘There is no military solution, there is no0 military solution’ – and at the end there has been a military solution.</paragraphe>
+        <paragraphe>So maybe here the same thing can happen. We Europeans, since we don’t want to participate in a military solution, we barricade ourselves in the belief that there is no military solution. In Syria there has been a military solution brought about by the Turks and the Russians, and this has changed the equilibrium in the eastern part of the Mediterranean.</paragraphe>
+        <paragraphe>I cannot prevent such a thing happening, and this is something that should be of very great concern to all of us, because I’m sure nobody will be very happy if in the Libyan coast there is a ring of military bases from the Russian and Turkish navy in front of the Italian coast, controlling both routes of illegal migration towards Europe in the eastern Mediterranean and now maybe in the central Mediterranean. At this time, at this hour – 10 o’clock at night – I think we can speak frankly among all of us and deal seriously with the situation we are facing.</paragraphe>
+        <paragraphe>Let’s hope that we are going to have good news in the next hours.</paragraphe>
+      </intervention>
+
+      <intervention interlocuteur="depute-mcallister" langue="de">
+        <paragraphe>Frau Präsidentin, meine sehr geehrten Damen und Herren, liebe Kolleginnen und Kollegen! Wir haben es gerade vom Hohen Vertreter gehört: In Libyen spielt sich ein politisches Drama ab, und zwar ein politisches und humanitäres Drama – direkt vor unserer Haustür. Dieses Drama hat viel zu lange viel zu wenig Beachtung gefunden. Die Zahlen der Vereinten Nationen sind bekannt: Seit Beginn der Offensive von General Haftar im April haben nach Angaben der UN über 1 100 Menschen ihr Leben verloren, es gibt über 340 000 Binnenvertriebene, und 900 000 Menschen sind auf humanitäre Hilfe angewiesen, davon zwei Drittel Frauen und Kinder. Die Not ist groß.</paragraphe>
+        <paragraphe>Ich finde, die seit Sonntag geltende Waffenruhe in Libyen ist ein Schritt nach vorne. Das Land und die Menschen brauchen jedoch – das haben wir gehört – einen dauerhaften Frieden. Die Bundesregierung und speziell die Bundeskanzlerin unterstützen seit geraumer Zeit Aktivitäten, einen dauerhaften Frieden in Libyen herzustellen. Und diese Konferenz, Herr Hoher Vertreter, die nach meinem Kenntnisstand am nächsten Sonntag in Berlin stattfinden wird, soll eben dazu einen aktiven Beitrag leisten.</paragraphe>
+        <paragraphe>Was wir auch als Vertreter eines Europäischen Parlaments klar sagen müssen, ist: Das ist nicht das erste Mal, dass wir diesen Konflikt debattieren. Alle Staaten, die an diesem Konflikt direkt oder indirekt beteiligt sind, müssen dafür sorgen, dass dieser Bürgerkrieg endlich beendet werden kann und Frieden in Libyen einkehren kann. Libyen soll künftig ein souveränes, ein friedliches Land sein. Erst wenn das gelingt, können wir über den Wiederaufbau konkret sprechen, und dann wird es auch eine besondere Aufgabe der Europäischen Union sein, Unterstützung zu geben.</paragraphe>
+      </intervention>
+
+      <intervention interlocuteur="depute-piri" langue="en">
+        <paragraphe>Madam President I would like first of all to say to the High Representative how much I appreciate – also at this time, in this plenary – his honesty and frankness on foreign policy debates, and how seriously he takes these debates in the European Parliament. Mr High Representative, although I have prepared a speech, I commit next time to just listen to your intervention and then to come with some political remarks instead of something I prepared in advance.</paragraphe>
+        <paragraphe>Early this morning, Khalifa Haftar walked away from the negotiating table without signing the ceasefire agreement that would have formalised the fragile truce in Libya that went into effect last Sunday. This is, of course, a major blow for the suffering people of Libya, for peace, and for the stability – as you said – of the wider Sahel region. Over the past nine months, 280 civilians and 2000 fighters have died, and almost 150 000 Libyans have had to free the violence. Increasing external interference, including Turkey’s recent decision to send troops, is turning Libya into another proxy conflict right on the EU’s borders. It is of vital importance that the current informal ceasefire holds, to prevent further escalation and misery. </paragraphe>
+        <paragraphe>High Representative, I commend your indispensable efforts of the past week and call on you to continue doing everything in your power to facilitate the ceasefire’s formalisation and implementation. The UN—led Berlin conference planned for this Sunday remains critical, and together with you, we all hope that it will take place. A final remark: the Libyan people deserve a long-term perspective of peace, security and reconstruction, and that’s what we’re all fighting for.</paragraphe>
+      </intervention>
+
+      <intervention interlocuteur="depute-dzhambazki" langue="bg">
+        <paragraphe>Г-жо Председател, г-н Върховен представител, колеги, отново никой в залата не нарича нещата с истинските им имена. Няма начин представителите в тази зала, които се интересуват от темата „Либия“, да не знаят, че срамната сделка между т.нар. министър-председател Сараж и турския президент Ердоган включва не само преместването на турски войници в Либия, включва не само подялбата на териториалните води в Средиземно море в ущърб на Кипър, в ущърб на държавата Израел, ако искате и в ущърб на Гърция. </paragraphe>
+        <paragraphe>Никой не казва една простичка истина, а тя е, че в момента Сараж и Ердоган заедно преместват ислямисти от Сирия в Либия. Бойците на Ислямска държава — тези, които водиха кървава гражданска война в Сирия, тези, които обезглавяваха хора, сега се преместват в Либия. Либия под Сараж и под Ердоган се превръща в нова крепост на Ислямска държава. Не можем да мълчим по тази тема, г-н комисар, не можете да мълчите по тази тема, това е Ваше задължение и трябва да го кажете</paragraphe>
+      </intervention>
+      
+      <intervention interlocuteur="depute-nikolaou" langue="el">
+        <paragraphe>Κυρία Πρόεδρε, η Ευρωπαϊκή Ένωση όχι μόνο δεν είναι απούσα, όπως λένε μερικοί, αντίθετα, μαζί με τις Ηνωμένες Πολιτείες της Αμερικής και το ΝΑΤΟ έχουν βαρύτατες ευθύνες για την ιμπεριαλιστική επέμβαση, τον εμφύλιο πόλεμο στη Λιβύη, για τον διαμελισμό της Συρίας. Οι συνέπειες είναι καταστροφικές για τους λαούς, ενώ ξανά σήμερα οι ανταγωνισμοί Ευρωπαϊκής Ένωσης-ΗΠΑ-ΝΑΤΟ με τη Ρωσία και την Κίνα, με την εμπλοκή χωρών όπως η Τουρκία, η Αίγυπτος και άλλες, για τον έλεγχο της ενέργειας έχουν διαμορφώσει εκρηκτική κατάσταση στη Λιβύη και στην περιοχή. Σε αυτό το επικίνδυνο για τους λαούς περιβάλλον, η αστική τάξη της Τουρκίας επιδιώκει, και με το απαράδεκτο τουρκο-λιβυκό σύμφωνο, να χαράξει αυθαίρετα τα θαλάσσια σύνορα στη Μεσόγειο. Το αφήγημα των ισχυρών συμμάχων της Ελλάδας και ο εφησυχασμός που καλλιεργεί η ελληνική κυβέρνηση έχουν χρεοκοπήσει. Οι Ηνωμένες Πολιτείες, η Ευρωπαϊκή Ένωση και το ΝΑΤΟ θεωρούν την Τουρκία στρατηγικό εταίρο. Με τη στάση τους αυτή οξύνουν την επιθετικότητά της. Απάντηση είναι η ένταση της συντονισμένης λαϊκής πάλης για καμιά αλλαγή συνόρων, ενάντια στις ξένες βάσεις, ενάντια στις ιμπεριαλιστικές ενώσεις, για να ζήσουν οι λαοί ειρηνικά, με τη δική τους εξουσία, με σεβασμό στα κυριαρχικά δικαιώματα. </paragraphe>
+      </intervention>
+      
+    </pointOrdreDuJour>
+  </seance>
+
+</compteRendu>

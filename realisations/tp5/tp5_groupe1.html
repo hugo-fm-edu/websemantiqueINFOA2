@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr"
+      prefix="cdg: http://www.compagnie-des-glaces.org/schema#
+              rdfs: http://www.w3.org/2000/01/rdf-schema#
+              foaf: http://xmlns.com/foaf/0.1/
+              dbo: http://dbpedia.org/ontology/">
+<head>
+  <meta charset="UTF-8">
+  <title>La Compagnie des Glaces : Saga, Intégrales, Tomes &amp; Personnages (RDFa)</title>
+  <style>
+    .integrale { border: 1px solid #999; padding: 1em; margin-bottom: 1em; }
+  </style>
+</head>
+<body>
+
+  <h1>La Compagnie des Glaces : Saga complète (RDFa)</h1>
+  
+  <div typeof="cdg:Auteur foaf:Person" resource="http://www.compagnie-des-glaces.org/schema#arnaud">
+    <p><span property="foaf:name">Georges-Jean Arnaud</span></p>
+  </div>
+
+  <div typeof="cdg:Saga" resource="http://www.compagnie-des-glaces.org/schema#compagnieDesGlaces">
+    <h2 property="cdg:titre">La Compagnie des glaces (Integrale)</h2>
+    <p>
+      <span property="dbo:author" resource="http://www.compagnie-des-glaces.org/schema#arnaud"></span>
+      Nombre de tomes : <span property="cdg:nombreDeTomes" datatype="http://www.w3.org/2001/XMLSchema#integer">16</span>
+    </p>
+    <ul>
+      <li property="cdg:theme">Science-Fiction</li>
+      <li property="cdg:theme">Monde post-apocalyptique</li>
+      <li property="cdg:theme">Litterature Francaise</li>
+    </ul>
+
+    <!-- Les Integrales sont imbriquees ICI (et non en siblings) pour que le -->
+    <!-- chainage RDFa (property+typeof) les rattache bien a la Saga.        -->
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale1">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">1</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 1</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/3714/mod11/la_compagnie_des_glaces_integrale_1-3714322-264-432.jpg" alt="Couverture Intégrale 1" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 1';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome1">
+            <span property="cdg:titre">La Compagnie des glaces</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">1</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome2">
+            <span property="cdg:titre">Le Sanctuaire des glaces</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">2</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome3">
+            <span property="cdg:titre">Le Peuple des glaces</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">3</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome4">
+            <span property="cdg:titre">Les Chasseurs des glaces</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">4</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Sur une Terre envahie par les glaces, la survie de l&#x27;humanite est assuree par les grandes compagnies ferroviaires. Le glaciologue Lien Rag s&#x27;interesse de trop pres a l&#x27;origine des Hommes Roux.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#lienRag">
+            <p><span property="foaf:name">Lien Rag</span></p>
+            <ul>
+              <li property="cdg:aPourFils" resource="http://www.compagnie-des-glaces.org/schema#jdrien">fils : Jdrien</li>
+              <li property="cdg:aPourEnnemi" resource="http://www.compagnie-des-glaces.org/schema#ladyDiana">ennemi : Lady Diana</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#leKid">allié : le Kid</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#liensun">allié : Liensun</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#farnelle">allié : Farnelle</li>
+            </ul>
+          </div>
+
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale2">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">2</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 2</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_2-207465-264-432.jpg" alt="Couverture Intégrale 2" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 2';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome5">
+            <span property="cdg:titre">L&#x27;Enfant des glaces</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">5</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome6">
+            <span property="cdg:titre">Les Otages des glaces</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">6</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome7">
+            <span property="cdg:titre">Le Gnome hallucine</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">7</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome8">
+            <span property="cdg:titre">La Compagnie de la Banquise</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">8</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Le fils de Lien Rag, Jdrien, ne d&#x27;un amour interdit avec une Femme du Froid, devient l&#x27;enjeu d&#x27;une folle competition.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#jdrien">
+            <p><span property="foaf:name">Jdrien</span></p>
+            <ul>
+              <li property="cdg:aPourPere" resource="http://www.compagnie-des-glaces.org/schema#lienRag">père : Lien Rag</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#yeuse">allié : Yeuse</li>
+            </ul>
+          </div>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale3">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">3</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 3</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_3-207469-264-432.jpg" alt="Couverture Intégrale 3" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 3';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome9">
+            <span property="cdg:titre">Le Reseau de Patagonie</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">9</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome10">
+            <span property="cdg:titre">Les Voiliers du rail</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">10</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome11">
+            <span property="cdg:titre">Les Fous du soleil</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">11</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome12">
+            <span property="cdg:titre">Cancer-Network</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">12</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Lien Rag entre de nouveau en dissidence contre la Compagnie de Lady Diana ; le Gnome hallucine devenu le Kid poursuit son reve de puissance.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#ladyDiana">
+            <p><span property="foaf:name">Lady Diana</span></p>
+            <ul>
+              <li property="cdg:aPourEnnemi" resource="http://www.compagnie-des-glaces.org/schema#lienRag">ennemi : Lien Rag</li>
+            </ul>
+          </div>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#leKid">
+            <p><span property="foaf:name">le Kid</span></p>
+            <ul>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#lienRag">allié : Lien Rag</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#liensun">allié : Liensun</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#farnelle">allié : Farnelle</li>
+            </ul>
+          </div>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale4">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">4</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 4</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_4-207474-264-432.jpg" alt="Couverture Intégrale 4" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 4';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome13">
+            <span property="cdg:titre">Station-Fantome</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">13</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome14">
+            <span property="cdg:titre">Les Hommes-Jonas</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">14</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome15">
+            <span property="cdg:titre">Terminus Amertume</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">15</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome16">
+            <span property="cdg:titre">Les Bruleurs de banquise</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">16</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Jdrien, Yeuse et leurs compagnons se refugient dans une Atlantide des glaces tandis que Lien Rag affronte une amibe geante.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#yeuse">
+            <p><span property="foaf:name">Yeuse</span></p>
+            <ul>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#gus">allié : Gus</li>
+            </ul>
+          </div>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#jdrien">Jdrien (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale5">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">5</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 5</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_5-207479-264-432.jpg" alt="Couverture Intégrale 5" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 5';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome17">
+            <span property="cdg:titre">Le Gouffre aux garous</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">17</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome18">
+            <span property="cdg:titre">Le Dirigeable sacrilege</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">18</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome19">
+            <span property="cdg:titre">Liensun</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">19</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome20">
+            <span property="cdg:titre">Les Eboueurs de la vie eternelle</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">20</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Le Kid veut detruire Kamenepolis ; Lien Rag part en quete de ses origines, lie au secret des Garous.</p>
+        <p><strong>Personnages</strong></p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#leKid">le Kid (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale6">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">6</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 6</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_6-207483-264-432.jpg" alt="Couverture Intégrale 6" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 6';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome21">
+            <span property="cdg:titre">Les Trains-cimetieres</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">21</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome22">
+            <span property="cdg:titre">Les Fils de Lien Rag</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">22</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome23">
+            <span property="cdg:titre">Voyageuse Yeuse</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">23</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome24">
+            <span property="cdg:titre">L&#x27;Ampoule de cendres</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">24</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Lien Rag a disparu depuis dix ans. Son fils Jdrien et Yeuse cherchent a savoir s&#x27;il est reellement mort.</p>
+        <p><strong>Personnages</strong></p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#jdrien">Jdrien (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#yeuse">Yeuse (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale7">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">7</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 7</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_7-207485-264-432.jpg" alt="Couverture Intégrale 7" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 7';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome25">
+            <span property="cdg:titre">Sun Company</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">25</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome26">
+            <span property="cdg:titre">Les Siberiens</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">26</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome27">
+            <span property="cdg:titre">Le Clochard ferroviaire</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">27</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome28">
+            <span property="cdg:titre">Les Wagons-memoires</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">28</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Apparition de Gus, le clochard ferroviaire, cul-de-jatte amnesique parcourant la banquise a la recherche d&#x27;une station legendaire.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#gus">
+            <p><span property="foaf:name">Gus</span></p>
+            <ul>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#yeuse">allié : Yeuse</li>
+            </ul>
+          </div>
+
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale8">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">8</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 8</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_8-207487-264-432.jpg" alt="Couverture Intégrale 8" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 8';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome29">
+            <span property="cdg:titre">Mausolee pour une locomotive</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">29</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome30">
+            <span property="cdg:titre">Dans le ventre d&#x27;une legende</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">30</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome31">
+            <span property="cdg:titre">Les Echafaudages d&#x27;epouvante</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">31</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome32">
+            <span property="cdg:titre">Les Montagnes affamees</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">32</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Yeuse et Gus decouvrent une station maudite et la locomotive de Kurts le pirate, porte vers la Concrete Station et la Voie Oblique.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#kurts">
+            <p><span property="foaf:name">Kurts</span></p>
+          </div>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#yeuse">Yeuse (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#gus">Gus (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale9">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">9</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 9</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_9-207488-264-432.jpg" alt="Couverture Intégrale 9" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 9';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome33">
+            <span property="cdg:titre">La Prodigieuse agonie</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">33</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome34">
+            <span property="cdg:titre">On m&#x27;appelait Lien Rag</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">34</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome35">
+            <span property="cdg:titre">Train special penitentiaire 34</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">35</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome36">
+            <span property="cdg:titre">Les Hallucines de la voie oblique</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">36</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Lady Diana fait enlever Yeuse ; Lien Rag et Kurts reviennent quinze ans apres leur disparition, transformes en Hommes du Froid.</p>
+        <p><strong>Personnages</strong></p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#ladyDiana">Lady Diana (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#yeuse">Yeuse (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#kurts">Kurts (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale10">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">10</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 10</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_10-207494-264-432.jpg" alt="Couverture Intégrale 10" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 10';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome37">
+            <span property="cdg:titre">L&#x27;Abominable postulat</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">37</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome38">
+            <span property="cdg:titre">Le Sang des Ragus</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">38</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome39">
+            <span property="cdg:titre">La Caste des Aiguilleurs</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">39</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome40">
+            <span property="cdg:titre">Les Exiles du ciel crouteux</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">40</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Le professeur Charlster veut faire reapparaitre le Soleil ; le Messie des Roux enquete sur les Aiguilleurs a Salt Station.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#charlster">
+            <p><span property="foaf:name">Professeur Charlster</span></p>
+          </div>
+
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale11">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">11</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 11</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_11-207495-264-432.jpg" alt="Couverture Intégrale 11" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 11';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome41">
+            <span property="cdg:titre">Exode barbare</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">41</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome42">
+            <span property="cdg:titre">La Chair des etoiles</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">42</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome43">
+            <span property="cdg:titre">L&#x27;Aube cruelle d&#x27;un temps nouveau</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">43</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome44">
+            <span property="cdg:titre">Les Canyons du Pacifique</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">44</span>)
+          </li>
+      </ul>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale12">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">12</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 12</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_12-207496-264-432.jpg" alt="Couverture Intégrale 12" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 12';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome45">
+            <span property="cdg:titre">Les Vagabonds des brumes</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">45</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome46">
+            <span property="cdg:titre">La Banquise dechiquetee</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">46</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome47">
+            <span property="cdg:titre">Soleil bleme</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">47</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome48">
+            <span property="cdg:titre">L&#x27;Huile des morts</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">48</span>)
+          </li>
+      </ul>
+        <p><strong>Personnages</strong></p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#leKid">le Kid (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale13">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">13</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 13</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_13-207498-264-432.jpg" alt="Couverture Intégrale 13" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 13';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome49">
+            <span property="cdg:titre">Les Oublies de Chimere</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">49</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome50">
+            <span property="cdg:titre">Les Cargos-Dirigeables du Soleil</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">50</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome51">
+            <span property="cdg:titre">La Guilde des sanguinaires</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">51</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome52">
+            <span property="cdg:titre">La Croix pirate</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">52</span>)
+          </li>
+      </ul>
+        <p><strong>Personnages</strong></p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#leKid">le Kid (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale14">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">14</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 14</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/207/mod11/la_compagnie_des_glaces_integrale_14-207499-264-432.jpg" alt="Couverture Intégrale 14" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 14';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome53">
+            <span property="cdg:titre">Le Pays de Djoug</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">53</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome54">
+            <span property="cdg:titre">La Banquise de bois</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">54</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome55">
+            <span property="cdg:titre">Iceberg-Ship</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">55</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome56">
+            <span property="cdg:titre">Lacustra City</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">56</span>)
+          </li>
+      </ul>
+      <p property="cdg:resume">Liensun, Lien Rag, le Kid et Farnelle creent l&#x27;Omnium du Pacifique et batissent Lacustra City sur pilotis.</p>
+        <p><strong>Personnages</strong></p>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#liensun">
+            <p><span property="foaf:name">Liensun</span></p>
+            <ul>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#lienRag">allié : Lien Rag</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#leKid">allié : le Kid</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#farnelle">allié : Farnelle</li>
+            </ul>
+          </div>
+          <div property="cdg:contientPersonnage" typeof="cdg:Personnage dbo:FictionalCharacter" resource="http://www.compagnie-des-glaces.org/schema#farnelle">
+            <p><span property="foaf:name">Farnelle</span></p>
+            <ul>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#lienRag">allié : Lien Rag</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#leKid">allié : le Kid</li>
+              <li property="cdg:aPourAllie" resource="http://www.compagnie-des-glaces.org/schema#liensun">allié : Liensun</li>
+            </ul>
+          </div>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#lienRag">Lien Rag (déjà décrit)</p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#leKid">le Kid (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale15">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">15</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 15</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/208/mod11/la_compagnie_des_glaces_integrale_15-207500-264-432.jpg" alt="Couverture Intégrale 15" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 15';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome57">
+            <span property="cdg:titre">L&#x27;Heritage du Bulb</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">57</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome58">
+            <span property="cdg:titre">Les Millenaires perdus</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">58</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome59">
+            <span property="cdg:titre">La Guerre du Peuple du Froid</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">59</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome60">
+            <span property="cdg:titre">Les Tombeaux de l&#x27;Antarctique</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">60</span>)
+          </li>
+      </ul>
+        <p><strong>Personnages</strong></p>
+          <p property="cdg:contientPersonnage" resource="http://www.compagnie-des-glaces.org/schema#kurts">Kurts (déjà décrit)</p>
+    </div>
+    <div class="integrale" property="cdg:aPourIntegrale" typeof="cdg:Integrale" resource="http://www.compagnie-des-glaces.org/schema#integrale16">
+      <p><span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">16</span></p>
+      <h2 property="cdg:titre">La Compagnie des glaces, Integrale 16</h2>
+      <img property="foaf:depiction" src="https://cdn1.booknode.com/book_cover/208/mod11/la_compagnie_des_glaces_integrale_16-207501-264-432.jpg" alt="Couverture Intégrale 16" width="150" onerror="this.onerror=null;this.style.display='inline-block';this.style.width='150px';this.style.height='245px';this.style.background='#eee';this.style.border='1px solid #ccc';this.style.textAlign='center';this.style.fontSize='0.8em';this.style.color='#666';this.alt='(image indisponible)\nCouverture Intégrale 16';"/>
+      <ul>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome61">
+            <span property="cdg:titre">La Charogne celeste</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">61</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome62">
+            <span property="cdg:titre">L&#x27;Avenir des dupes</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">62</span>)
+          </li>
+          <li property="cdg:contientTome" typeof="cdg:Tome" resource="http://www.compagnie-des-glaces.org/schema#tome63">
+            <span property="cdg:titre">Il etait une fois la Compagnie des Glaces</span>
+            (<span property="cdg:numero" datatype="http://www.w3.org/2001/XMLSchema#integer">63</span>)
+          </li>
+      </ul>
+    </div>
+  </div>
+
+  <hr/>
+  <p>
+    Vocabulaire : <code>cdg:</code> = <code>http://www.compagnie-des-glaces.org/schema#</code>
+    (propriétés propres à la saga : relations entre personnages, structure narrative),
+    <code>foaf:</code> = <code>http://xmlns.com/foaf/0.1/</code> (noms de personnes),
+    <code>dbo:</code> = <code>http://dbpedia.org/ontology/</code> (typage <code>FictionalCharacter</code>,
+    relation <code>author</code>), vocabulaires réutilisés depuis le <a href="https://lov.linkeddata.es/dataset/lov/" target="_blank">LOV</a>
+    plutôt que réinventés, conformément aux bonnes pratiques W3C DWBP.
+    La propriété <code>cdg:contientPersonnage</code> relie une Intégrale à un Personnage,
+    en miroir de <code>cdg:contientTome</code> (Intégrale → Tome).
+    Les vignettes de couverture sont rattachées à chaque Intégrale via
+    <code>foaf:depiction</code> (propriété FOAF standard pour lier une ressource
+    à une image qui la représente), plutôt que par une propriété <code>cdg:</code>
+    propre, conformément au même principe de réutilisation du vocabulaire LOD.
+  </p>
+
+</body>
+</html>

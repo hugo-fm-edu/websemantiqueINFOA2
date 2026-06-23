@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="zh" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="site.title">PRENOM NOM - Portfolio Web Sémantique</title>
+  <meta name="description" content="Portfolio multilingue - Web Sémantique" />
+
+  <!-- Métadonnées auteur en schema.org (microdata), conformément aux consignes de référencement -->
+  <meta itemprop="author" content="Hugo FERREIRA MIGUEL" />
+
+  <!-- Alternates hreflang : mêmes page/ancre dans chaque langue disponible -->
+  <link rel="alternate" hreflang="fr" href="https://hugo-fm-edu.github.io/websemantiqueINFOA2/fr/index.html" data-hreflang-auto />
+  <link rel="alternate" hreflang="en" href="https://hugo-fm-edu.github.io/websemantiqueINFOA2/en/index.html" data-hreflang-auto />
+  <link rel="alternate" hreflang="zh" href="https://hugo-fm-edu.github.io/websemantiqueINFOA2/zh/index.html" data-hreflang-auto />
+  <link rel="alternate" hreflang="x-default" href="https://hugo-fm-edu.github.io/websemantiqueINFOA2/fr/index.html" />
+
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="../assets/js/i18n.js" defer></script>
+</head>
+<body class="home" itemscope itemtype="https://schema.org/WebSite">
+  <meta itemprop="name" content="Portfolio Web Sémantique" />
+
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-text" data-i18n="site.author">PRENOM NOM</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-link is-current" data-i18n="nav.home">Accueil</a>
+        <a href="cv.html" class="nav-link" data-i18n="nav.about">À propos</a>
+        <a href="projets.html" class="nav-link" data-i18n="nav.projects">Réalisations</a>
+      </nav>
+
+      <div class="lang-switcher" role="group" aria-label="Changer de langue">
+        <a href="#" data-lang-switch="fr" lang="fr" aria-label="Français">FR</a>
+        <a href="#" data-lang-switch="en" lang="en" aria-label="English">EN</a>
+        <a href="#" data-lang-switch="zh" lang="zh" aria-label="中文" class="is-active">中文</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1 data-i18n="home.hero_title">PLACEHOLDER - Titre d'accroche du portfolio</h1>
+      <p class="hero-subtitle" data-i18n="home.hero_subtitle">PLACEHOLDER - Sous-titre</p>
+      <p class="hero-intro" data-i18n="home.intro_paragraph">PLACEHOLDER - Paragraphe d'introduction</p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="projets.html" data-i18n="home.cta_projects">Voir mes réalisations →</a>
+        <a class="btn btn-secondary" href="cv.html" data-i18n="home.cta_about">Mon profil →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.rights">Portfolio réalisé dans le cadre du cours de Web Sémantique.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="lemonde.xsl"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Actu : Toute l’actualité sur Le Monde.fr.</title>
+    <description>Actu  - Découvrez gratuitement tous les articles, les vidéos et les infographies de la rubrique Actu sur Le Monde.fr.</description>
+    <copyright>Le Monde - L’utilisation des flux RSS du Monde.fr est réservée à un usage strictement personnel, non professionnel et non collectif. Toute autre exploitation doit faire l’objet d’une autorisation et donner lieu au versement d’une rémunération. Contact : syndication@lemonde.fr</copyright>
+    <link>https://www.lemonde.fr/m-actu/rss_full.xml</link>
+    <pubDate>Thu, 11 Jun 2026 12:04:01 +0000</pubDate>
+    <language>fr</language>
+    <atom:link href="https://www.lemonde.fr/m-actu/rss_full.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title><![CDATA[Adieux à Loana Petrucciani, figure emblématique de la téléréalité, à Nice]]></title>
+      <pubDate>Fri, 10 Apr 2026 14:29:50 +0200</pubDate>
+      <updated>Fri, 10 Apr 2026 14:54:17 +0200</updated>
+      <description><![CDATA[Le 25 mars, son corps avait été découvert sans vie dans son petit appartement niçois, à côté de celui de son chien. Loana Petrucciani sera, après ses funérailles, incinérée dans l’intimité.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/disparitions/article/2026/04/10/adieux-a-loana-petrucciani-figure-emblematique-de-la-telerealite_6678974_3382.html</guid>
+      <link>https://www.lemonde.fr/disparitions/article/2026/04/10/adieux-a-loana-petrucciani-figure-emblematique-de-la-telerealite_6678974_3382.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2026/04/10/488/0/4128/2064/644/322/60/0/e01eeae_ftp-1-0xvcen9qz3hx-5730046-01-06.jpg">
+        <media:description type="plain">Sortie du cercueil de Loana Petrucciani de la cathédrale Sainte-Réparate de Nice, le 10 avril 2026.</media:description>
+        <media:credit scheme="urn:ebu">THIBAUD MORITZ/AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Alain Orsoni ou l’enfer corse]]></title>
+      <pubDate>Mon, 12 Jan 2026 17:54:50 +0100</pubDate>
+      <updated>Tue, 13 Jan 2026 11:32:06 +0100</updated>
+      <description><![CDATA[Nous republions cet article de décembre 2012 après la mort d’Alain Orsoni, le 12 janvier 2026. L’ancien dirigeant nationaliste corse a été abattu sur l’île lors des obsèques de sa mère, a appris « Le Monde » de source judiciaire. Il avait 71 ans.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/archives/article/2026/01/12/alain-orsoni-ou-l-enfer-corse_4313486_1819219.html</guid>
+      <link>https://www.lemonde.fr/archives/article/2026/01/12/alain-orsoni-ou-l-enfer-corse_4313486_1819219.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2015/05/11/306/0/3543/1772/644/322/60/0/ill_4631364_8cd0_000_par8118205.jpg">
+        <media:credit scheme="urn:ebu">Pascal Pochard-Casabianca/AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Robert Badinter, l’abolition de la peine de mort ou le combat d’une vie]]></title>
+      <pubDate>Fri, 09 Feb 2024 11:46:31 +0100</pubDate>
+      <updated>Fri, 09 Feb 2024 14:29:34 +0100</updated>
+      <description><![CDATA[En 2016, l’ancien garde des sceaux de François Mitterrand revenait sur l’abolition, trente-cinq ans auparavant, de la peine de mort, son grand œuvre.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-actu/article/2024/02/09/robert-badinter-l-abolition-de-la-peine-de-mort-ou-le-combat-d-une-vie_5013451_4497187.html</guid>
+      <link>https://www.lemonde.fr/m-actu/article/2024/02/09/robert-badinter-l-abolition-de-la-peine-de-mort-ou-le-combat-d-une-vie_5013451_4497187.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2016/10/12/261/0/1438/717/644/322/60/0/47d10c8_2016101545.0.1828695689Couv3_Badinter_web.jpg">
+        <media:description type="plain">Robert Badinter dans son appartement à Paris, en septembre 2016.</media:description>
+        <media:credit scheme="urn:ebu">Alexandre Guirkinger pour M Le magazine du Monde</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Benoît XVI, premier « pape émérite », théologien conservateur devenu pontife malgré lui, est mort]]></title>
+      <pubDate>Sat, 31 Dec 2022 10:44:55 +0100</pubDate>
+      <updated>Sat, 31 Dec 2022 11:44:28 +0100</updated>
+      <description><![CDATA[Joseph Ratzinger, élu pape en 2005, avait été le premier de l’histoire moderne à quitter volontairement sa charge, en 2013. Il est mort samedi, à l’âge de 95 ans.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/disparitions/article/2022/12/31/benoit-xvi-premier-pape-emerite-theologien-conservateur-devenu-pontife-malgre-lui_6156178_3382.html</guid>
+      <link>https://www.lemonde.fr/disparitions/article/2022/12/31/benoit-xvi-premier-pape-emerite-theologien-conservateur-devenu-pontife-malgre-lui_6156178_3382.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/12/30/412/0/3000/1500/644/322/60/0/07323e2_1672395008182-000-par2005041946604.jpg">
+        <media:description type="plain">Joseph Ratzinger, lors de l’inauguration de son pontificat, au Vatican, le 19 avril 2005.</media:description>
+        <media:credit scheme="urn:ebu">PATRICK HERTZOG / AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[« Je sais clairement maintenant que je me sens ukrainienne, que je m’identifie à mon pays, j’ai un sentiment profond de patriotisme »]]></title>
+      <pubDate>Tue, 30 Aug 2022 19:00:03 +0200</pubDate>
+      <updated>Thu, 07 Sep 2023 07:45:37 +0200</updated>
+      <description><![CDATA[Olga passe des vacances sur l’île du nord de l’Europe, mais ne peut s’empêcher de penser au sort réservé aux habitants de l’Ukraine, où Sasha, après avoir célébré la fête nationale, envisage de quitter son travail. Pour la vingt-septième semaine, les deux sœurs racontent leur quotidien à « M Le magazine du Monde ».]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/30/le-monde-pense-a-l-ukraine-en-islande-quasiment-tous-les-panneaux-de-signalisation-sont-en-jaune-et-bleu_6139546_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/30/le-monde-pense-a-l-ukraine-en-islande-quasiment-tous-les-panneaux-de-signalisation-sont-en-jaune-et-bleu_6139546_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/24/126/0/709/354/644/322/60/0/dcf2e8f_216075-3286264.jpg">
+        <media:credit scheme="urn:ebu">Aline Zalko pour M Le magazine du Monde</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[« A ce prix-là, autant prendre la bouteille » : ces flambeurs qui vous font dépenser plus]]></title>
+      <pubDate>Sat, 27 Aug 2022 05:30:10 +0200</pubDate>
+      <updated>Sat, 27 Aug 2022 11:21:20 +0200</updated>
+      <description><![CDATA[« Les casse-pieds de l’été » (8/8). Certains individus ont le chic pour gâcher les vacances.  Cette semaine, les amoureux du superflu coûteux, de l’huile d’olive rare et des activités tendance qui vous font passer pour un pingre.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/27/a-ce-prix-la-autant-prendre-la-bouteille-ces-flambeurs-qui-vous-font-depenser-plus_6139170_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/27/a-ce-prix-la-autant-prendre-la-bouteille-ces-flambeurs-qui-vous-font-depenser-plus_6139170_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/07/14/0/0/1500/750/644/322/60/0/e099391_1657791488692-web-mlemonde-2x1-rgb-big.jpg">
+        <media:credit scheme="urn:ebu">Olga Prader pour « M Le magazine du Monde »</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Sanna Marin dans la tourmente, c’est peut-être un détail pour vous…]]></title>
+      <pubDate>Wed, 24 Aug 2022 16:18:40 +0200</pubDate>
+      <updated>Thu, 08 Sep 2022 16:57:59 +0200</updated>
+      <description><![CDATA[Mais pas pour Marc Beaugé. Le 19 août, la première ministre finlandaise, Sanna Marin, a dû tenir une conférence de presse pour répondre à la polémique soulevée par la diffusion d’une vidéo la montrant en train de faire la fête.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/24/sanna-marin-dans-la-tourmente-c-est-peut-etre-un-detail-pour-vous_6138900_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/24/sanna-marin-dans-la-tourmente-c-est-peut-etre-un-detail-pour-vous_6138900_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/23/125/0/1500/750/644/322/60/0/9b9e5ba_215937-3286367.jpg">
+        <media:description type="plain">La première ministre finlandaise, Sanna Marin, lors de sa conférence de presse, à Helsinki, le 19 août.</media:description>
+        <media:credit scheme="urn:ebu">Roni Rekomaa / Lehtikuva / AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Guerre en Ukraine : « Avec la fête nationale, j’ai vraiment peur. Tout le monde parle de bombardements qui pourraient s’intensifier »]]></title>
+      <pubDate>Tue, 23 Aug 2022 18:26:43 +0200</pubDate>
+      <updated>Fri, 01 Sep 2023 09:12:10 +0200</updated>
+      <description><![CDATA[Après avoir passé une dizaine de jours ensemble à Kiev, Olga et Sasha se séparent. La première rentre à Paris, avant de partir pour l’Islande. La deuxième s’inquiète à l’approche de la fête de l’indépendance, qui a lieu le 24 août. Pour la vingt-sixième semaine, les deux sœurs racontent leur quotidien à « M Le magazine du Monde ».]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/23/guerre-en-ukraine-avec-la-fete-nationale-j-ai-vraiment-peur-tout-le-monde-parle-de-bombardements-qui-pourraient-s-intensifier_6138796_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/23/guerre-en-ukraine-avec-la-fete-nationale-j-ai-vraiment-peur-tout-le-monde-parle-de-bombardements-qui-pourraient-s-intensifier_6138796_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/17/263/0/709/354/644/322/60/0/55318fe_215301-3285693.jpg">
+        <media:credit scheme="urn:ebu">ALINE ZALKO POUR M LE MAGAZINE DU MONDE</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Thomas Simonnet ouvre un nouveau chapitre aux Editions de Minuit]]></title>
+      <pubDate>Tue, 23 Aug 2022 06:00:18 +0200</pubDate>
+      <updated>Fri, 02 Sep 2022 16:04:06 +0200</updated>
+      <description><![CDATA[C’est lui qui, en janvier, a eu les faveurs d’Irène Lindon pour lui succéder à la tête de la prestigieuse maison d’édition vendue à Gallimard. A la rentrée, cet éditeur aguerri présentera les deux premiers romans publiés sous sa direction.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/23/thomas-simonnet-ouvre-un-nouveau-chapitre-aux-editions-de-minuit_6138732_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/23/thomas-simonnet-ouvre-un-nouveau-chapitre-aux-editions-de-minuit_6138732_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/17/379/0/1075/537/644/322/60/0/cec1fd8_214915-3285314.jpg">
+        <media:description type="plain">Thomas Simonnet, à Lagrasse (Aude), le 11 août 2022.</media:description>
+        <media:credit scheme="urn:ebu">Idriss Bigou-Gilles</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[À São Paulo, Júlio Lancellotti, le curé des pauvres qui défie Jair Bolsonaro]]></title>
+      <pubDate>Mon, 22 Aug 2022 06:30:17 +0200</pubDate>
+      <updated>Fri, 02 Sep 2022 16:02:16 +0200</updated>
+      <description><![CDATA[Le prêtre brésilien, âgé de 73 ans, a toujours pris fait et cause pour les sans-abri et les exclus. Alors que débute la campagne pour la présidentielle du 2 octobre, ce héros des miséreux, défenseur de la justice sociale, est courtisé par l’ex-président Lula, qui se représente face à l’actuel chef de l’Etat.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/22/a-sao-paulo-julio-lancellotti-le-cure-des-pauvres-qui-defie-jair-bolsonaro_6138653_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/22/a-sao-paulo-julio-lancellotti-le-cure-des-pauvres-qui-defie-jair-bolsonaro_6138653_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/12/185/0/1500/750/644/322/60/0/f13f1b9_214933-3284457.jpg">
+        <media:description type="plain">Júlio Lancellotti en train de distribuer des vêtements dans sa paroisse, à São Paulo, le 30 mars.</media:description>
+        <media:credit scheme="urn:ebu">Filipe Araujo/AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[La candidate conservatrice Liz Truss à l’usine, c’est peut-être un détail pour vous…]]></title>
+      <pubDate>Sun, 21 Aug 2022 12:30:10 +0200</pubDate>
+      <updated>Fri, 02 Sep 2022 16:06:01 +0200</updated>
+      <description><![CDATA[Liz Truss, secrétaire d’Etat britannique des affaires étrangères et candidate des Tories à la succession du premier ministre Boris Johnson, s’est rendue dans une entreprise du Yorkshire, le 9 août dernier. Une visite menée manu militari.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/21/la-candidate-conservatrice-liz-truss-a-l-usine-c-est-peut-etre-un-detail-pour-vous_6138600_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/21/la-candidate-conservatrice-liz-truss-a-l-usine-c-est-peut-etre-un-detail-pour-vous_6138600_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/16/32/0/1500/750/644/322/60/0/12739a2_215201-3285710.jpg">
+        <media:description type="plain">Liz Truss, à l’usine Reliance Precision Limited, spécialisée dans l’ingénierie de pointe, à Huddersfield, au Royaume-Uni, le 9 août 2022.</media:description>
+        <media:credit scheme="urn:ebu">Ian Forsyth-Pool/Getty Images/Getty Images via AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Salman Rushdie dans « Le Monde », le sinistre feuilleton d’une victime de l’obscurantisme]]></title>
+      <pubDate>Sat, 20 Aug 2022 11:30:09 +0200</pubDate>
+      <description><![CDATA[L’écrivain britannique a été poignardé le 12 août dernier lors d’une conférence dans le nord des Etats-Unis, trente-trois ans après une fatwa de l’ayatollah Khomeyni. Le nom de l’auteur des « Versets sataniques » est apparu pour la première fois dans le quotidien le 30 octobre 1981.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/20/salman-rushdie-dans-le-monde-le-sinistre-feuilleton-d-une-victime-de-l-obscurantisme_6138547_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/20/salman-rushdie-dans-le-monde-le-sinistre-feuilleton-d-une-victime-de-l-obscurantisme_6138547_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/17/124/0/4680/2340/644/322/60/0/3892cdb_1660746377805-000-1933gm.jpg">
+        <media:description type="plain">L’écrivain britannique Salman Rushdie à Paris, le 10 septembre 2018.</media:description>
+        <media:credit scheme="urn:ebu">Joël Saget/AFP </media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[« Oh ! je vais t’accompagner… Je prends une douche et j’arrive… » : ils retardent tout le monde]]></title>
+      <pubDate>Sat, 20 Aug 2022 06:00:08 +0200</pubDate>
+      <updated>Sat, 20 Aug 2022 13:13:14 +0200</updated>
+      <description><![CDATA[« Les casse-pieds de l’été » (7/8). Certains individus ont le chic pour gâcher les vacances. « M » vous indique ceux à éviter pour préserver vos précieux moments de détente. Cette semaine, ces amis qui ont toujours une chose à faire au dernier moment.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/20/oh-je-vais-t-accompagner-je-prends-une-douche-et-j-arrive-ils-retardent-tout-le-monde_6138523_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/20/oh-je-vais-t-accompagner-je-prends-une-douche-et-j-arrive-ils-retardent-tout-le-monde_6138523_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/07/14/0/0/1500/750/644/322/60/0/e099391_1657791488692-web-mlemonde-2x1-rgb-big.jpg">
+        <media:credit scheme="urn:ebu">OLGA PRADER POUR M LE MAGAZINE DU MONDE</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Guerre en Ukraine : « Je raconte l’histoire de mon ami S., qui est sur le front, mais cela fait mal à tout le monde. Je m’arrête »]]></title>
+      <pubDate>Tue, 16 Aug 2022 18:04:55 +0200</pubDate>
+      <updated>Sat, 03 Sep 2022 12:10:42 +0200</updated>
+      <description><![CDATA[Olga et Sasha, réunies à Kiev depuis le 7 août, font le tour de la famille et des amis, profitant du calme relatif dans la capitale tandis que, à l’est du pays, les bombardements sont incessants. Pour la vingt-cinquième semaine, les deux sœurs racontent leur quotidien à « M Le magazine du Monde ».]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/16/guerre-en-ukraine-je-commence-a-raconter-l-histoire-de-mon-ami-s-qui-est-sur-le-front-mais-cela-fait-mal-a-tout-le-monde-je-m-arrete_6138192_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/16/guerre-en-ukraine-je-commence-a-raconter-l-histoire-de-mon-ami-s-qui-est-sur-le-front-mais-cela-fait-mal-a-tout-le-monde-je-m-arrete_6138192_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/08/274/0/1144/572/644/322/60/0/b07edc1_214029-3285196.jpg">
+        <media:credit scheme="urn:ebu">Aline Zalko pour M Le magazine du Monde</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Antonio Guterres et Naruhito devant des « shôji », c’est peut-être un détail pour vous…]]></title>
+      <pubDate>Sun, 14 Aug 2022 12:00:10 +0200</pubDate>
+      <updated>Thu, 08 Sep 2022 16:54:36 +0200</updated>
+      <description><![CDATA[Mais pas pour Marc Beaugé. Le 8 août, le secrétaire général de l’ONU a été reçu au palais impérial de Tokyo par l’empereur du Japon. Une visite officielle qui n’avait rien d’une escapade estivale.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/14/antonio-guterres-et-naruhito-devant-des-shoji-c-est-peut-etre-un-detail-pour-vous_6138021_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/14/antonio-guterres-et-naruhito-devant-des-shoji-c-est-peut-etre-un-detail-pour-vous_6138021_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/10/100/0/1500/750/644/322/60/0/d05084d_214233-3285291.jpg">
+        <media:description type="plain">L’empereur du Japon Naruhito et le secrétaire général de l’ONU Antonio Guterres, au palais impérial de Tokyo, le 8 août 2022.</media:description>
+        <media:credit scheme="urn:ebu">Handout/Imperial Household Agency/AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[« C’est juste une question d’habitude » : tellement hyperdisciplinés qu’ils donnent des complexes]]></title>
+      <pubDate>Sat, 13 Aug 2022 18:03:26 +0200</pubDate>
+      <updated>Sun, 14 Aug 2022 12:40:25 +0200</updated>
+      <description><![CDATA[« Les casse-pieds de l’été » (6/8). Certains individus ont le chic pour gâcher les vacances. Cette semaine, « M » vous parle de ces amis si organisés, du footing matinal au coucher des enfants, qu’ils ne veulent rien laisser au hasard.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/13/c-est-juste-une-question-d-habitude-tellement-hyperdisciplines-qu-ils-donnent-des-complexes_6137971_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/13/c-est-juste-une-question-d-habitude-tellement-hyperdisciplines-qu-ils-donnent-des-complexes_6137971_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/07/14/133/0/1500/750/644/322/60/0/9e07154_1657791365036-web-mlemonde-3x2-rgb-big.jpg">
+        <media:credit scheme="urn:ebu">Olga Prader pour M Le magazine du Monde</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Guerre en Ukraine : « J’aperçois ma sœur et ma mère sur le quai. Je sors et je serre Sasha dans mes bras. Je pleure. C’est un soulagement immense »]]></title>
+      <pubDate>Tue, 09 Aug 2022 18:15:55 +0200</pubDate>
+      <updated>Fri, 12 Aug 2022 17:53:40 +0200</updated>
+      <description><![CDATA[Olga a retrouvé sa cadette à Kiev pour la première fois depuis le déclenchement de l’invasion russe. Et elle expérimente à son tour la vie ponctuée par les sirènes d’alerte. Pour la vingt-quatrième semaine, les deux sœurs racontent leur quotidien.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/09/guerre-en-ukraine-j-apercois-ma-s-ur-et-ma-mere-sur-le-quai-je-sors-et-je-serre-sasha-dans-mes-bras-je-pleure-c-est-un-soulagement-immense_6137610_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/09/guerre-en-ukraine-j-apercois-ma-s-ur-et-ma-mere-sur-le-quai-je-sors-et-je-serre-sasha-dans-mes-bras-je-pleure-c-est-un-soulagement-immense_6137610_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/08/271/0/1144/572/644/322/60/0/b07edc1_214029-3285196.jpg">
+        <media:credit scheme="urn:ebu">Aline Zalko pour M Le magazine du Monde</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[« Les casse-pieds de l’été » : les superprofiteurs des vacances]]></title>
+      <pubDate>Sat, 06 Aug 2022 18:00:07 +0200</pubDate>
+      <updated>Sat, 06 Aug 2022 19:22:45 +0200</updated>
+      <description><![CDATA[« Les casse-pieds de l’été » (5/8). Certains individus ont le chic pour gâcher les vacances. « M » vous indique ceux à éviter pour préserver vos précieux moments de détente. Cette semaine, ces amis qui tout en séjournant chez vous s’engraissent en louant leur appartement.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/06/on-va-dans-la-drome-on-loue-l-appartement-pendant-ce-temps-la-les-superprofiteurs-des-vacances_6137376_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/06/on-va-dans-la-drome-on-loue-l-appartement-pendant-ce-temps-la-les-superprofiteurs-des-vacances_6137376_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/07/14/0/0/1500/750/644/322/60/0/e099391_1657791488692-web-mlemonde-2x1-rgb-big.jpg">
+        <media:credit scheme="urn:ebu">Olga Prader pour M Le magazine du Monde</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Les footballeuses anglaises reines d’Europe, c’est peut-être un détail pour vous…]]></title>
+      <pubDate>Wed, 03 Aug 2022 14:45:18 +0200</pubDate>
+      <updated>Thu, 08 Sep 2022 16:53:30 +0200</updated>
+      <description><![CDATA[Mais pas pour Marc Beaugé. Dimanche 31 juillet, les Lionnes remportaient l’Euro de football chez elles, à Wembley. Un triomphe à tous points de vue.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/03/les-footballeuses-anglaises-reines-d-europe-c-est-peut-etre-un-detail-pour-vous_6137045_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/03/les-footballeuses-anglaises-reines-d-europe-c-est-peut-etre-un-detail-pour-vous_6137045_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/08/02/0/0/1500/750/644/322/60/0/cbf80d6_213381-3284775.jpg">
+        <media:description type="plain">L’attaquante anglaise Beth Mead, sacrée meilleure joueuse et meilleure buteuse de l’Euro féminin de football, le 31 juillet 2022, au stade de Wembley, à Londres.</media:description>
+        <media:credit scheme="urn:ebu">Nigel Keene/ProSportsImages/DPPI via AFP</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title><![CDATA[Au cœur de l’Amazonie, une jeunesse désenchantée]]></title>
+      <pubDate>Wed, 03 Aug 2022 06:00:13 +0200</pubDate>
+      <updated>Fri, 02 Sep 2022 16:07:23 +0200</updated>
+      <description><![CDATA[Fleuves fragiles (2/5). Ils sont des sources de vie et des façonneurs d’espaces naturels. Mais les cours d’eau sont aujourd’hui menacés par le dérèglement climatique et les infrastructures humaines. Au cœur de l’Amazonie brésilienne, le rio Tupana, qu’a arpenté le photographe Daniel Jack Lyons, n’est plus que l’ombre de lui-même.]]></description>
+      <guid isPermaLink="true">https://www.lemonde.fr/m-le-mag/article/2022/08/03/au-c-ur-de-l-amazonie-une-jeunesse-desenchantee_6136986_4500055.html</guid>
+      <link>https://www.lemonde.fr/m-le-mag/article/2022/08/03/au-c-ur-de-l-amazonie-une-jeunesse-desenchantee_6136986_4500055.html</link>
+      <media:content width="644" height="322" url="https://img.lemde.fr/2022/07/20/253/0/1200/600/644/322/60/0/fa3f112_211411-3281423.jpg">
+        <media:description type="plain">« Andira », juin 2021.</media:description>
+        <media:credit scheme="urn:ebu">Daniel Jack Lyons</media:credit>
+      </media:content>
+    </item>
+  </channel>
+</rss>

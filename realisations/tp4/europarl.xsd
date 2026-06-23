@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- ================================================================= -->
+  <!--  TYPES SIMPLES                                                    -->
+  <!-- ================================================================= -->
+
+  <!-- Periode de mandature : ex. 2019-2024 -->
+  <xs:simpleType name="PeriodeMandature">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{4}-[0-9]{4}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Code pays ISO 3166 (2 majuscules) ou EU -->
+  <xs:simpleType name="CodePays">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[A-Z]{2}|EU"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Code langue ISO 639-1 : deux lettres minuscules (fr, de, el...) -->
+  <xs:simpleType name="CodeLangue">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[a-z]{2}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Nom de groupe parlementaire europeen -->
+  <xs:simpleType name="NomGroupeParlementaire">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="PPE"/>
+      <xs:enumeration value="S&amp;D"/>
+      <xs:enumeration value="Renew"/>
+      <xs:enumeration value="Verts/ALE"/>
+      <xs:enumeration value="ID"/>
+      <xs:enumeration value="ECR"/>
+      <xs:enumeration value="GUE/NGL"/>
+      <xs:enumeration value="NI"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Identifiant interne : ex. depute-borrell, mvt-psoe -->
+  <xs:simpleType name="Identifiant">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[a-z]+-[A-Za-z0-9-]+"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Type d'intervention -->
+  <xs:simpleType name="TypeIntervention">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="discours"/>
+      <xs:enumeration value="questionCarteBleue"/>
+      <xs:enumeration value="reponseCarteBleue"/>
+      <xs:enumeration value="presidence"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- ================================================================= -->
+  <!--  TYPES COMPLEXES                                                  -->
+  <!-- ================================================================= -->
+
+  <!-- Nom d'un pays dans une langue donnee (ex. <nom langue="fr">Espagne</nom>) -->
+  <xs:complexType name="NomLocalise">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="langue" type="CodeLangue" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Pays : code ISO, nombre de deputes, un ou plusieurs noms localises -->
+  <xs:complexType name="Pays">
+    <xs:sequence>
+      <xs:element name="nom" type="NomLocalise" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="code"          type="CodePays"            use="required"/>
+    <xs:attribute name="nombreDeputes" type="xs:positiveInteger"  use="required"/>
+  </xs:complexType>
+
+  <!-- Mouvement politique national : nom, pays concerne,
+       et groupe parlementaire europeen de rattachement -->
+  <xs:complexType name="MouvementPolitiqueNational">
+    <xs:sequence>
+      <xs:element name="nom" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="identifiant" type="Identifiant"           use="required"/>
+    <xs:attribute name="pays"        type="CodePays"              use="required"/>
+    <xs:attribute name="groupe"      type="NomGroupeParlementaire" use="required"/>
+  </xs:complexType>
+
+  <!-- Depute europeen : identifiant, prenom, nom, pays, mouvement national,
+       date et lieu de naissance, e-mail, site web -->
+  <xs:complexType name="DeputeEuropeen">
+    <xs:sequence>
+      <xs:element name="prenom"        type="xs:string"/>
+      <xs:element name="nom"           type="xs:string"/>
+      <xs:element name="dateNaissance" type="xs:date"   minOccurs="0"/>
+      <xs:element name="lieuNaissance" type="xs:string" minOccurs="0"/>
+      <xs:element name="email"         type="xs:string" minOccurs="0"/>
+      <xs:element name="siteWeb"       type="xs:anyURI" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="identifiant" type="Identifiant" use="required"/>
+    <xs:attribute name="pays"        type="CodePays"    use="required"/>
+    <!-- ref vers un MouvementPolitiqueNational (controle par keyref) -->
+    <xs:attribute name="mouvement"   type="Identifiant" use="required"/>
+  </xs:complexType>
+
+  <!-- Membre de la Commission ou du Conseil -->
+  <xs:complexType name="MembreCommissionConseil">
+    <xs:sequence>
+      <xs:element name="prenom"   type="xs:string"/>
+      <xs:element name="nom"      type="xs:string"/>
+      <xs:element name="fonction" type="xs:string"/>
+    </xs:sequence>
+    <xs:attribute name="identifiant" type="Identifiant" use="required"/>
+    <xs:attribute name="pays"        type="CodePays"    use="required"/>
+  </xs:complexType>
+
+  <!-- Referentiel : toutes les entites "de reference" du document -->
+  <xs:complexType name="Referentiel">
+    <xs:sequence>
+      <xs:element name="pays"                       type="Pays"                       maxOccurs="unbounded"/>
+      <xs:element name="mouvementPolitiqueNational" type="MouvementPolitiqueNational" maxOccurs="unbounded"/>
+      <xs:element name="deputeEuropeen"             type="DeputeEuropeen"             maxOccurs="unbounded"/>
+      <xs:element name="membreCommissionConseil"    type="MembreCommissionConseil"    maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Intervention : un ou plusieurs paragraphes, attribuee a un interlocuteur,
+       avec heure de debut et langue source -->
+  <xs:complexType name="Intervention">
+    <xs:sequence>
+      <xs:element name="paragraphe" type="xs:string" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <!-- reference vers un depute OU un membre de la commission (keyref) -->
+    <xs:attribute name="interlocuteur" type="Identifiant"      use="required"/>
+    <xs:attribute name="heureDebut"    type="xs:time"          use="optional"/>
+    <xs:attribute name="langue"        type="CodeLangue"       use="required"/>
+    <xs:attribute name="type"          type="TypeIntervention" default="discours"/>
+  </xs:complexType>
+
+  <!-- Point d'ordre du jour : intitule, heure de debut,
+       interventions + declarations ecrites -->
+  <xs:complexType name="PointOrdreDuJour">
+    <xs:sequence>
+      <xs:element name="intitule"          type="xs:string"/>
+      <xs:element name="intervention"      type="Intervention" maxOccurs="unbounded"/>
+      <xs:element name="declarationEcrite" type="Intervention" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="numero"     type="xs:positiveInteger" use="required"/>
+    <xs:attribute name="heureDebut" type="xs:time"            use="optional"/>
+  </xs:complexType>
+
+  <!-- Seance parlementaire : date + un ou plusieurs points d'ordre du jour -->
+  <xs:complexType name="SeanceParlementaire">
+    <xs:sequence>
+      <xs:element name="pointOrdreDuJour" type="PointOrdreDuJour" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="date" type="xs:date"   use="required"/>
+    <xs:attribute name="lieu" type="xs:string" use="optional"/>
+  </xs:complexType>
+
+  <!-- ================================================================= -->
+  <!--  ELEMENT RACINE + CONTRAINTES DE CLE                              -->
+  <!-- ================================================================= -->
+
+  <xs:element name="compteRendu">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="referentiel" type="Referentiel"/>
+        <xs:element name="seance"      type="SeanceParlementaire" maxOccurs="unbounded"/>
+      </xs:sequence>
+      <xs:attribute name="legislature" type="xs:positiveInteger" use="required"/>
+      <xs:attribute name="mandature"   type="PeriodeMandature"   use="required"/>
+    </xs:complexType>
+
+    <!-- CLE : tout pays a un code unique -->
+    <xs:key name="clePays">
+      <xs:selector xpath="referentiel/pays"/>
+      <xs:field    xpath="@code"/>
+    </xs:key>
+
+    <!-- CLE : tout mouvement a un identifiant unique -->
+    <xs:key name="cleMouvement">
+      <xs:selector xpath="referentiel/mouvementPolitiqueNational"/>
+      <xs:field    xpath="@identifiant"/>
+    </xs:key>
+
+    <!-- CLE : tout interlocuteur (depute OU commissaire) a un identifiant unique -->
+    <xs:key name="cleInterlocuteur">
+      <xs:selector xpath="referentiel/deputeEuropeen | referentiel/membreCommissionConseil"/>
+      <xs:field    xpath="@identifiant"/>
+    </xs:key>
+
+    <!-- KEYREF : le mouvement d'un depute doit exister dans le referentiel -->
+    <xs:keyref name="refMouvementDepute" refer="cleMouvement">
+      <xs:selector xpath="referentiel/deputeEuropeen"/>
+      <xs:field    xpath="@mouvement"/>
+    </xs:keyref>
+
+    <!-- KEYREF : le pays d'un mouvement doit exister -->
+    <xs:keyref name="refPaysMouvement" refer="clePays">
+      <xs:selector xpath="referentiel/mouvementPolitiqueNational"/>
+      <xs:field    xpath="@pays"/>
+    </xs:keyref>
+
+    <!-- KEYREF : le pays d'un depute doit exister -->
+    <xs:keyref name="refPaysDepute" refer="clePays">
+      <xs:selector xpath="referentiel/deputeEuropeen"/>
+      <xs:field    xpath="@pays"/>
+    </xs:keyref>
+
+    <!-- KEYREF : le pays d'un membre commission/conseil doit exister -->
+    <xs:keyref name="refPaysMembre" refer="clePays">
+      <xs:selector xpath="referentiel/membreCommissionConseil"/>
+      <xs:field    xpath="@pays"/>
+    </xs:keyref>
+
+    <!-- KEYREF CENTRAL : toute intervention (et toute declaration ecrite)
+         doit etre attribuee a un interlocuteur repertorie -->
+    <xs:keyref name="refInterlocuteur" refer="cleInterlocuteur">
+      <xs:selector xpath=".//intervention | .//declarationEcrite"/>
+      <xs:field    xpath="@interlocuteur"/>
+    </xs:keyref>
+
+  </xs:element>
+
+</xs:schema>

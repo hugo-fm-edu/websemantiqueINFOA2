@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:cdg="http://www.compagnie-des-glaces.org/schema#">
+
+  <cdg:Auteur rdf:about="http://www.compagnie-des-glaces.org/schema#arnaud">
+    <cdg:nom>Georges-Jean Arnaud</cdg:nom>
+  </cdg:Auteur>
+
+  <!-- ===================== La saga ========================== -->
+  <cdg:Saga rdf:about="http://www.compagnie-des-glaces.org/schema#compagnieDesGlaces">
+    <cdg:titre>La Compagnie des glaces (Integrale)</cdg:titre>
+    <cdg:aPourAuteur rdf:resource="http://www.compagnie-des-glaces.org/schema#arnaud"/>
+    <cdg:nombreDeTomes rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</cdg:nombreDeTomes>
+    <cdg:theme>Science-Fiction</cdg:theme>
+    <cdg:theme>Monde post-apocalyptique</cdg:theme>
+    <cdg:theme>Litterature Francaise</cdg:theme>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale1"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale2"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale3"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale4"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale5"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale6"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale7"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale8"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale9"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale10"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale11"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale12"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale13"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale14"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale15"/>
+    <cdg:aPourIntegrale rdf:resource="http://www.compagnie-des-glaces.org/schema#integrale16"/>
+  </cdg:Saga>
+
+  <!-- ===================== Integrale 1 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale1">
+    <cdg:titre>La Compagnie des glaces, Integrale 1</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cdg:numero>
+    <cdg:resume>Sur une Terre envahie par les glaces, la survie de l'humanite est assuree par les grandes compagnies ferroviaires. Le glaciologue Lien Rag s'interesse de trop pres a l'origine des Hommes Roux.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome1"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome2"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome3"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome4"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome1">
+    <cdg:titre>La Compagnie des glaces</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome2">
+    <cdg:titre>Le Sanctuaire des glaces</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome3">
+    <cdg:titre>Le Peuple des glaces</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome4">
+    <cdg:titre>Les Chasseurs des glaces</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 2 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale2">
+    <cdg:titre>La Compagnie des glaces, Integrale 2</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</cdg:numero>
+    <cdg:resume>Le fils de Lien Rag, Jdrien, ne d'un amour interdit avec une Femme du Froid, devient l'enjeu d'une folle competition.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome5"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome6"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome7"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome8"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome5">
+    <cdg:titre>L'Enfant des glaces</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome6">
+    <cdg:titre>Les Otages des glaces</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome7">
+    <cdg:titre>Le Gnome hallucine</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome8">
+    <cdg:titre>La Compagnie de la Banquise</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 3 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale3">
+    <cdg:titre>La Compagnie des glaces, Integrale 3</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</cdg:numero>
+    <cdg:resume>Lien Rag entre de nouveau en dissidence contre la Compagnie de Lady Diana ; le Gnome hallucine devenu le Kid poursuit son reve de puissance.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome9"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome10"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome11"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome12"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome9">
+    <cdg:titre>Le Reseau de Patagonie</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome10">
+    <cdg:titre>Les Voiliers du rail</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome11">
+    <cdg:titre>Les Fous du soleil</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome12">
+    <cdg:titre>Cancer-Network</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 4 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale4">
+    <cdg:titre>La Compagnie des glaces, Integrale 4</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</cdg:numero>
+    <cdg:resume>Jdrien, Yeuse et leurs compagnons se refugient dans une Atlantide des glaces tandis que Lien Rag affronte une amibe geante.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome13"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome14"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome15"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome16"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome13">
+    <cdg:titre>Station-Fantome</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome14">
+    <cdg:titre>Les Hommes-Jonas</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome15">
+    <cdg:titre>Terminus Amertume</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome16">
+    <cdg:titre>Les Bruleurs de banquise</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 5 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale5">
+    <cdg:titre>La Compagnie des glaces, Integrale 5</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</cdg:numero>
+    <cdg:resume>Le Kid veut detruire Kamenepolis ; Lien Rag part en quete de ses origines, lie au secret des Garous.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome17"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome18"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome19"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome20"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome17">
+    <cdg:titre>Le Gouffre aux garous</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome18">
+    <cdg:titre>Le Dirigeable sacrilege</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome19">
+    <cdg:titre>Liensun</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome20">
+    <cdg:titre>Les Eboueurs de la vie eternelle</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 6 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale6">
+    <cdg:titre>La Compagnie des glaces, Integrale 6</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</cdg:numero>
+    <cdg:resume>Lien Rag a disparu depuis dix ans. Son fils Jdrien et Yeuse cherchent a savoir s'il est reellement mort.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome21"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome22"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome23"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome24"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome21">
+    <cdg:titre>Les Trains-cimetieres</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">21</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome22">
+    <cdg:titre>Les Fils de Lien Rag</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">22</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome23">
+    <cdg:titre>Voyageuse Yeuse</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">23</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome24">
+    <cdg:titre>L'Ampoule de cendres</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">24</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 7 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale7">
+    <cdg:titre>La Compagnie des glaces, Integrale 7</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</cdg:numero>
+    <cdg:resume>Apparition de Gus, le clochard ferroviaire, cul-de-jatte amnesique parcourant la banquise a la recherche d'une station legendaire.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome25"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome26"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome27"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome28"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome25">
+    <cdg:titre>Sun Company</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome26">
+    <cdg:titre>Les Siberiens</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">26</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome27">
+    <cdg:titre>Le Clochard ferroviaire</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">27</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome28">
+    <cdg:titre>Les Wagons-memoires</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">28</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 8 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale8">
+    <cdg:titre>La Compagnie des glaces, Integrale 8</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</cdg:numero>
+    <cdg:resume>Yeuse et Gus decouvrent une station maudite et la locomotive de Kurts le pirate, porte vers la Concrete Station et la Voie Oblique.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome29"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome30"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome31"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome32"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome29">
+    <cdg:titre>Mausolee pour une locomotive</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">29</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome30">
+    <cdg:titre>Dans le ventre d'une legende</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome31">
+    <cdg:titre>Les Echafaudages d'epouvante</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">31</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome32">
+    <cdg:titre>Les Montagnes affamees</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">32</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 9 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale9">
+    <cdg:titre>La Compagnie des glaces, Integrale 9</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</cdg:numero>
+    <cdg:resume>Lady Diana fait enlever Yeuse ; Lien Rag et Kurts reviennent quinze ans apres leur disparition, transformes en Hommes du Froid.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome33"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome34"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome35"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome36"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome33">
+    <cdg:titre>La Prodigieuse agonie</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome34">
+    <cdg:titre>On m'appelait Lien Rag</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome35">
+    <cdg:titre>Train special penitentiaire 34</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome36">
+    <cdg:titre>Les Hallucines de la voie oblique</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">36</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 10 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale10">
+    <cdg:titre>La Compagnie des glaces, Integrale 10</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</cdg:numero>
+    <cdg:resume>Le professeur Charlster veut faire reapparaitre le Soleil ; le Messie des Roux enquete sur les Aiguilleurs a Salt Station.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome37"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome38"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome39"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome40"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome37">
+    <cdg:titre>L'Abominable postulat</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome38">
+    <cdg:titre>Le Sang des Ragus</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">38</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome39">
+    <cdg:titre>La Caste des Aiguilleurs</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">39</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome40">
+    <cdg:titre>Les Exiles du ciel crouteux</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 11 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale11">
+    <cdg:titre>La Compagnie des glaces, Integrale 11</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</cdg:numero>
+    <cdg:resume>La Petite Panique annonce la fin de l'ere glaciaire ; le satellite S.A.S. malade laisse passer les premiers rayons du soleil.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome41"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome42"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome43"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome44"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome41">
+    <cdg:titre>Exode barbare</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">41</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome42">
+    <cdg:titre>La Chair des etoiles</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">42</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome43">
+    <cdg:titre>L'Aube cruelle d'un temps nouveau</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">43</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome44">
+    <cdg:titre>Les Canyons du Pacifique</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">44</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 12 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale12">
+    <cdg:titre>La Compagnie des glaces, Integrale 12</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</cdg:numero>
+    <cdg:resume>Avec la fonte des glaces, la Compagnie de la Banquise sombre. Le Kid reve d'un empire maritime depuis le volcan Titan.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome45"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome46"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome47"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome48"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome45">
+    <cdg:titre>Les Vagabonds des brumes</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome46">
+    <cdg:titre>La Banquise dechiquetee</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">46</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome47">
+    <cdg:titre>Soleil bleme</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">47</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome48">
+    <cdg:titre>L'Huile des morts</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">48</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 13 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale13">
+    <cdg:titre>La Compagnie des glaces, Integrale 13</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</cdg:numero>
+    <cdg:resume>Lien Rag croise un vaisseau fantome ; la Guilde des Harponneurs, ennemie du Kid, reapparait en Antarctique.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome49"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome50"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome51"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome52"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome49">
+    <cdg:titre>Les Oublies de Chimere</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">49</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome50">
+    <cdg:titre>Les Cargos-Dirigeables du Soleil</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome51">
+    <cdg:titre>La Guilde des sanguinaires</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">51</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome52">
+    <cdg:titre>La Croix pirate</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">52</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 14 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale14">
+    <cdg:titre>La Compagnie des glaces, Integrale 14</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</cdg:numero>
+    <cdg:resume>Liensun, Lien Rag, le Kid et Farnelle creent l'Omnium du Pacifique et batissent Lacustra City sur pilotis.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome53"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome54"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome55"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome56"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome53">
+    <cdg:titre>Le Pays de Djoug</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">53</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome54">
+    <cdg:titre>La Banquise de bois</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">54</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome55">
+    <cdg:titre>Iceberg-Ship</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">55</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome56">
+    <cdg:titre>Lacustra City</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">56</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 15 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale15">
+    <cdg:titre>La Compagnie des glaces, Integrale 15</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</cdg:numero>
+    <cdg:resume>La Guilde des Harponneurs envahit la Patagonie ; Kurts le pirate perd la vie ; les Roux disputent l'Antarctique.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome57"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome58"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome59"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome60"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome57">
+    <cdg:titre>L'Heritage du Bulb</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">57</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome58">
+    <cdg:titre>Les Millenaires perdus</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome59">
+    <cdg:titre>La Guerre du Peuple du Froid</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">59</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome60">
+    <cdg:titre>Les Tombeaux de l'Antarctique</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</cdg:numero>
+  </cdg:Tome>
+
+  <!-- ===================== Integrale 16 ===================== -->
+  <cdg:Integrale rdf:about="http://www.compagnie-des-glaces.org/schema#integrale16">
+    <cdg:titre>La Compagnie des glaces, Integrale 16</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</cdg:numero>
+    <cdg:resume>La Terre semble en finir avec la periode glaciaire mais le rechauffement brutal provoque des catastrophes. Un possible renouveau apparait.</cdg:resume>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome61"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome62"/>
+    <cdg:contientTome rdf:resource="http://www.compagnie-des-glaces.org/schema#tome63"/>
+  </cdg:Integrale>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome61">
+    <cdg:titre>La Charogne celeste</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">61</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome62">
+    <cdg:titre>L'Avenir des dupes</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">62</cdg:numero>
+  </cdg:Tome>
+  <cdg:Tome rdf:about="http://www.compagnie-des-glaces.org/schema#tome63">
+    <cdg:titre>Il etait une fois la Compagnie des Glaces</cdg:titre>
+    <cdg:numero rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">63</cdg:numero>
+  </cdg:Tome>
+
+</rdf:RDF>
